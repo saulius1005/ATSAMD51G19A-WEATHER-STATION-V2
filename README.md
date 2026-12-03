@@ -6,7 +6,8 @@
 
 ## Wiring Diagram
 
-<img width="640" height="480" alt="atsamd51g19a_weather_station_v_2_0" src="https://github.com/user-attachments/assets/b729922c-9fcf-4927-84ce-f273d6142394" />
+<img width="640" height="480" alt="atsamd51g19a_weather_station_v_2_0" src="https://github.com/user-attachments/assets/8a347c6b-fe15-4022-8361-bcdb478550c5" />
+
 
 ## Enclosure Model
 
