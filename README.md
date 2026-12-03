@@ -8,6 +8,11 @@
 
 <img width="640" height="480" alt="atsamd51g19a_weather_station_v_2_0" src="https://github.com/user-attachments/assets/b729922c-9fcf-4927-84ce-f273d6142394" />
 
+## Enclosure Model
+
+https://grabcad.com/library/enclosure-box-for-weather-station-v2-1
+
+## Short Description
 
 The main purpose of this weather station is to calculate the position of the Sun in the sky based on environmental, location, and time data. The calculated Sun position and other environmental parameters are then transmitted to the solar tracker towers, which return their operating data. All collected and calculated data is finally transmitted to a server and stored in Google Sheets for monitoring, analysis, and further processing.
 
