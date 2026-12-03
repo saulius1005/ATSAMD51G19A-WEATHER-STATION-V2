@@ -1,9 +1,7 @@
 
 # Weather Station v2.0
 
-*(Still in progress. Near to copmletion)*
-
-<img width="640" height="360" alt="IMG_20261114_124412_840" src="https://github.com/user-attachments/assets/7672319d-d7e7-4325-9689-7812c27fa3ba" />
+<img width="640" height="360" alt="IMG_20261127_100544_906" src="https://github.com/user-attachments/assets/203c8fb3-9cff-46e9-a53b-1d014094bba7" />
 
 
 ## Wiring Diagram
@@ -134,7 +132,7 @@ If the frame is corrupted or the CRC is incorrect, it is ignored.
 An example tower response frame is:
 
 ```text
-[004792126807dc3fb025a0370ee15b10]
+[004792126807dc3fb0025a0370ee15b10]
 ```
 
 The frame contains:
@@ -145,8 +143,7 @@ The frame contains:
 1268 - current elevation: 47.12°
 07dc - solar panel voltage: 201.2 V
 3fb  - solar panel current: 10.19 A
-00   - tower end-switch value
-       (not implemented yet; reserved for future use)
+00   - tower error code (not implemented yet; in progress)
 25a  - azimuth motor voltage: 60.2 V
 037  - azimuth motor current: 0.55 A
 0ee  - elevation motor voltage: 23.8 V
