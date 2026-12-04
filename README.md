@@ -1,15 +1,19 @@
 
 # Weather Station v2.0
 
-*(Still in progress. Near to copmletion)*
-
-<img width="640" height="360" alt="IMG_20261114_124412_840" src="https://github.com/user-attachments/assets/7672319d-d7e7-4325-9689-7812c27fa3ba" />
+<img width="640" height="360" alt="IMG_20261127_100544_906" src="https://github.com/user-attachments/assets/203c8fb3-9cff-46e9-a53b-1d014094bba7" />
 
 
 ## Wiring Diagram
 
-<img width="640" height="480" alt="atsamd51g19a_weather_station_v_2_0" src="https://github.com/user-attachments/assets/b729922c-9fcf-4927-84ce-f273d6142394" />
+<img width="640" height="480" alt="atsamd51g19a_weather_station_v_2_0" src="https://github.com/user-attachments/assets/8a347c6b-fe15-4022-8361-bcdb478550c5" />
 
+
+## Enclosure Model
+
+https://grabcad.com/library/enclosure-box-for-weather-station-v2-1
+
+## Short Description
 
 The main purpose of this weather station is to calculate the position of the Sun in the sky based on environmental, location, and time data. The calculated Sun position and other environmental parameters are then transmitted to the solar tracker towers, which return their operating data. All collected and calculated data is finally transmitted to a server and stored in Google Sheets for monitoring, analysis, and further processing.
 
@@ -134,7 +138,7 @@ If the frame is corrupted or the CRC is incorrect, it is ignored.
 An example tower response frame is:
 
 ```text
-[004792126807dc3fb025a0370ee15b10]
+[004792126807dc3fb0025a0370ee15b10]
 ```
 
 The frame contains:
@@ -145,8 +149,7 @@ The frame contains:
 1268 - current elevation: 47.12°
 07dc - solar panel voltage: 201.2 V
 3fb  - solar panel current: 10.19 A
-00   - tower end-switch value
-       (not implemented yet; reserved for future use)
+00   - tower error code (not implemented yet; in progress)
 25a  - azimuth motor voltage: 60.2 V
 037  - azimuth motor current: 0.55 A
 0ee  - elevation motor voltage: 23.8 V
