@@ -711,7 +711,20 @@ void UserInterface(Windows_names_t window) {
 
                 ILI9341_fill_ALL_color_DMA(keyboard.background_color); //background
 
-                ili9341_draw_rect(0, 0, 48, 20, BLACK, 1); //and buttons frames
+                /*ili9341_draw_rect(0, 0, 48, 20, BLACK, 1); //and buttons frames
+                uint16_t y = 6;
+                ILI9341_draw_formatted_line(18, &y, WHITE, BLACK, "<");
+
+                ili9341_draw_rect(48, 0, 48, 20, YELLOW, 1);
+                y = 6;
+                ILI9341_draw_formatted_line(60, &y, BLACK, YELLOW, "View");
+
+                ili9341_draw_rect(96, 0, 48, 20, GREEN, 1);
+                y = 6;
+                ILI9341_draw_formatted_line(108, &y, RED, GREEN, "SET");*/
+                
+                
+                 ili9341_draw_rect(0, 0, 48, 20, BLACK, 1); //and buttons frames
                 uint16_t y = 6;
                 ILI9341_draw_formatted_line(18, &y, WHITE, BLACK, "<");
 
@@ -722,6 +735,14 @@ void UserInterface(Windows_names_t window) {
                 ili9341_draw_rect(96, 0, 48, 20, GREEN, 1);
                 y = 6;
                 ILI9341_draw_formatted_line(108, &y, RED, GREEN, "SET");
+
+                ili9341_draw_rect(144, 0, 48, 20, DARK_BLUE, 1);
+                y = 6;
+                ILI9341_draw_formatted_line(156, &y, CYAN, DARK_BLUE, "Prev");
+
+                ili9341_draw_rect(192, 0, 48, 20, RED, 1);
+                y = 6;
+                ILI9341_draw_formatted_line(204, &y, WHITE, RED, "Next");
 
 
                 Windows.background_updater = true;
@@ -752,14 +773,16 @@ void UserInterface(Windows_names_t window) {
                     y -= 12;
                     ILI9341_draw_formatted_line(120, &y, text_color, keyboard.background_color, "Current: %2d.%02dA", current_tower -> panel.current / 100, current_tower -> panel.current % 100);
                                         
-                    char *ess = (current_tower ->es == 0) ? "Normal " :
-                                (current_tower ->es == 1) ? "El.min " :
-                                (current_tower ->es == 2) ? "El.Max " :
-                                (current_tower ->es == 4) ? "Az.min " :
-                                (current_tower ->es == 8) ? "Az.Max " :
+                    char *ess = (current_tower ->es == 0) ? "All OK      " : //0- all ok, ws 1-crc, 2-timeout | tc 3-crc, 4-timeout | 5-az min/max | 6-el min max | 7- not used for now
+                                (current_tower ->es == 1) ? "W.S. crc8!  " :
+                                (current_tower ->es == 2) ? "W.S. t.out! " :
+                                (current_tower ->es == 3) ? "T.C. crc8!  " :
+                                (current_tower ->es == 4) ? "T.C. t.out! " :
+                                (current_tower ->es == 5) ? "Az. min/Max!" :
+                                (current_tower ->es == 6) ? "El. min/Max!" :
                                                             "unknown";
                     
-                    ILI9341_draw_formatted_line(0, &y, text_color, keyboard.background_color, "End switch: %s", ess);
+                    ILI9341_draw_formatted_line(0, &y, text_color, keyboard.background_color, "Error: %s", ess);
                     y -= 12;
                     uint32_t power_kw_x100 = (current_tower -> panel.power + 5000) / 10000;
                     ILI9341_draw_formatted_line(120, &y, text_color, keyboard.background_color, "Power: %4d.%02dkW", power_kw_x100 / 100, power_kw_x100 % 100);
@@ -879,8 +902,8 @@ void UserInterface(Windows_names_t window) {
                         }
                     }
                 }
-
-
+                
+                
                 // Touch button check
                 if (XPT2046_switch(64, 812, 3700, 4000)) { // < 
                     Windows.background_updater = false;
@@ -916,7 +939,56 @@ void UserInterface(Windows_names_t window) {
                         keyboard.status ^= 1;                       
                     }
                     changing_current_param = 2;
-                }
+                    
+                } else if (XPT2046_switch(2468, 3248, 3700, 4000)) { // Previous tower to view
+                    if(1 > current_id_in_view+1)
+                        current_id_in_view--;                     
+                    keyboard.status = CLOSE;                  
+                    changing_current_param = 3;
+                    
+                } else if (XPT2046_switch(3280, 4000, 3700, 4000)) { // Next tower to view
+                    if(A7672E_NET.towers_in_total > current_id_in_view+1)
+                        current_id_in_view++;
+                    keyboard.status = CLOSE;
+                    changing_current_param = 4;
+                }               
+
+               /* // Touch button check
+                if (XPT2046_switch(64, 812, 3700, 4000)) { // < 
+                    Windows.background_updater = false;
+                    Windows.Window = MAIN_WINDOW;
+                    keyboard.status = CLOSE;
+                    Windows.once_per_second_update = 0;
+                    changing_current_param = 0;
+                    
+                    uint16_t id_txt_color = text_color;
+                    
+                } else if (XPT2046_switch(844, 1624, 3700, 4000)) { // View Tower data by id
+                    
+                    if(changing_current_param != 1 && keyboard.status){                        
+                        ILI9341_fill_PART_color_DMA(keyboard.background_color, 0, 239, y, y+23);
+                    }
+                    else{
+                        if(keyboard.status){ //if keyboard open before close
+                            ILI9341_fill_PART_color_DMA(keyboard.background_color, 0, 239, y, y+23);
+                        }
+                        keyboard.status ^= 1;                       
+                    }
+                    changing_current_param = 1;
+                    
+                } else if (XPT2046_switch(1656, 2436, 3700, 4000)) { // Set total towers in system
+                    
+                    if(changing_current_param != 2 && keyboard.status){                        
+                        ILI9341_fill_PART_color_DMA(keyboard.background_color, 0, 239, y, y+23);
+                    }
+                    else{
+                        if(keyboard.status){ //if keyboard open before close
+                            ILI9341_fill_PART_color_DMA(keyboard.background_color, 0, 239, y, y+23);
+                        }
+                        keyboard.status ^= 1;                       
+                    }
+                    changing_current_param = 2;
+                }*/
 
             }
 

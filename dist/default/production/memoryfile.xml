@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project>
-  <executable name="dist/default/production/ATSAMD51G19A-WEATHER-STATION-V2.production.elf">
+  <executable name="dist/default/production/ATSAMD51G19A-WEATHER-STATION-V2.X.production.elf">
     <memory name="program">
       <units>bytes</units>
       <length>524288</length>
-      <used>181180</used>
-      <free>343108</free>
+      <used>181528</used>
+      <free>342760</free>
     </memory>
     <memory name="data">
       <units>bytes</units>
