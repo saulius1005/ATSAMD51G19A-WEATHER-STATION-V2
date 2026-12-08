@@ -941,7 +941,7 @@ void UserInterface(Windows_names_t window) {
                     changing_current_param = 2;
                     
                 } else if (XPT2046_switch(2468, 3248, 3700, 4000)) { // Previous tower to view
-                    if(1 > current_id_in_view+1)
+                    if(1 >= current_id_in_view+1)
                         current_id_in_view--;                     
                     keyboard.status = CLOSE;                  
                     changing_current_param = 3;

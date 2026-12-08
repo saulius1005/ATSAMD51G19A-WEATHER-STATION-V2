@@ -1,7 +1,7 @@
 Archive member included to satisfy reference by file (symbol)
 
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                              C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o (__pic32c_data_initialization)
+                              C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o (__pic32c_data_initialization)
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
                               build/default/debug/windows.o (memcmp)
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -19,7 +19,7 @@ C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchrnul.o)
                               C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchr.o) (__strchrnul)
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
-                              C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o (__libc_init_array)
+                              C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o (__libc_init_array)
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(libc.o)
                               C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o) (__progname_full)
 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vsnprintf.o)
@@ -178,154 +178,154 @@ section                    address  length [bytes]      (dec)  Description
 .text                        0x260           0x20          32  App's exec code 
 .ARM.exidx                   0x280            0x8           8   
 .rodata                      0x288        0x1e780      124800  Read-only const 
-.text                      0x1ea08         0x3670       13936  App's exec code 
-.text                      0x22078         0x1560        5472  App's exec code 
-.text                      0x235d8          0xf20        3872  App's exec code 
-.dinit                     0x244f8          0x900        2304   
-.text                      0x24df8          0x820        2080  App's exec code 
-.rodata                    0x25618          0x75c        1884  Read-only const 
-.text                      0x25d74          0x628        1576  App's exec code 
-.text.__dummy_decompres    0x2639c            0x4           4   
-.text.__fmt_fp             0x263a0          0x4cc        1228   
-.text.strtoimax            0x2686c            0x4           4   
-.text.__fmt_a              0x26870          0x4a0        1184   
-.text                      0x26d10          0x494        1172  App's exec code 
-.text                      0x271a4          0x418        1048  App's exec code 
-.text.__intscan            0x275bc          0x3d4         980   
-.text.__printf_core        0x27990          0x330         816   
-.rodata                    0x27cc0          0x325         805  Read-only const 
-.text                      0x27fe8          0x310         784  App's exec code 
-.text                      0x282f8          0x300         768  App's exec code 
-.text                      0x285f8          0x2a0         672  App's exec code 
-.text.atan                 0x28898          0x254         596   
-.text                      0x28aec          0x250         592  App's exec code 
-.text                      0x28d3c          0x250         592  App's exec code 
-.text.__aeabi_dadd         0x28f8c          0x23e         574   
-.text.Default_Handler      0x291ca            0x2           2   
-.text                      0x291cc          0x23c         572  App's exec code 
-.text.__aeabi_ddiv         0x29408          0x216         534   
-.text.__dummy_init_tls     0x2961e            0x2           2   
-.text.atan2                0x29620          0x20c         524   
-.rodata                    0x2982c          0x1ac         428  Read-only const 
-.text.tan                  0x299d8          0x1a4         420   
-.text                      0x29b7c          0x198         408  App's exec code 
-.text.strtoumax            0x29d14            0x4           4   
-.text.acos                 0x29d18          0x174         372   
-.text                      0x29e8c          0x170         368  App's exec code 
-.text.__toread_needs_st    0x29ffc            0x4           4   
-.text.asin                 0x2a000          0x160         352   
-.text.fmod                 0x2a160          0x14c         332   
-.text.__dummy_fmt3         0x2a2ac            0x4           4   
-.text.cos                  0x2a2b0          0x138         312   
-.text.sqrt                 0x2a3e8          0x134         308   
-.text.__aeabi_dmul         0x2a51c          0x130         304   
-.text.__fmt_x              0x2a64c          0x122         290   
-.text.__dummy              0x2a76e            0x2           2   
-.text.sin                  0x2a770          0x120         288   
-.text                      0x2a890          0x11c         284  App's exec code 
-.text.expf                 0x2a9ac          0x10c         268   
-.rodata                    0x2aab8          0x10a         266  Read-only const 
-.text.__dummy              0x2abc2            0x2           2   
-.text                      0x2abc4          0x104         260  App's exec code 
-.rodata                    0x2acc8          0x100         256  Read-only const 
-.rodata.__SEGGER_RTL_ka    0x2adc8          0x100         256   
-.text.tanf                 0x2aec8           0xec         236   
-.text                      0x2afb4           0xd4         212  App's exec code 
-.text                      0x2b088           0xcc         204  App's exec code 
-.text.__pop_int            0x2b154           0xc4         196   
-.text.floor                0x2b218           0xc4         196   
-.text.__SEGGER_RTL_floa    0x2b2dc           0xc4         196   
-.text.__fmt_d              0x2b3a0           0xa4         164   
-.text                      0x2b444           0x9c         156  App's exec code 
-.text.__SEGGER_RTL_floa    0x2b4e0           0x88         136   
-.text                      0x2b568           0x84         132  App's exec code 
-.text.__pad                0x2b5ec           0x7c         124   
-.text.__cvt_u              0x2b668           0x78         120   
-.text.__fmt_o              0x2b6e0           0x72         114   
-.text.__pop_ptr            0x2b752           0x70         112   
-.text.__dummy1             0x2b7c2            0x4           4   
-.rodata.__SEGGER_RTL_fl    0x2b7c8           0x70         112   
-.text.Reset_Handler        0x2b838           0x68         104   
-.text.__strchrnul          0x2b8a0           0x60          96   
-.text.vsnprintf            0x2b900           0x60          96   
-.rodata.__SEGGER_RTL_fl    0x2b960           0x60          96   
-.text.__libc_start_init    0x2b9c0           0x5c          92   
-.text.__shgetc             0x2ba1c           0x58          88   
-.text.__fmt_s              0x2ba74           0x58          88   
-.text.__fmt_u              0x2bacc           0x56          86   
-.text.ldexp                0x2bb24           0x54          84   
-.text.strtox               0x2bb78           0x52          82   
-.text.__aeabi_d2f          0x2bbca           0x4c          76   
-.text.__toread             0x2bc16           0x4a          74   
-.text.__aeabi_d2iz         0x2bc60           0x4a          74   
-.text.CMCC_Configure       0x2bcac           0x48          72   
-.text.atoi                 0x2bcf4           0x48          72   
-.text                      0x2bd3c           0x40          64  App's exec code 
-.text                      0x2bd7c           0x40          64  App's exec code 
-.text.memmove              0x2bdbc           0x40          64   
-.text.__dummy_fmt4         0x2bdfc            0x4           4   
-.rodata.__SEGGER_RTL_fl    0x2be00           0x40          64   
-.text.__SEGGER_RTL_floa    0x2be40           0x40          64   
-.text.__aeabi_dcmple       0x2be80           0x3c          60   
-.text.__aeabi_dcmpge       0x2bebc           0x3c          60   
-.text.ldexpf               0x2bef8           0x3c          60   
-.text.strstr               0x2bf34           0x38          56   
-.text.__fmt_state          0x2bf6c           0x38          56   
-.text.__dummy_fmts         0x2bfa4            0x4           4   
-.rodata.__SEGGER_RTL_fl    0x2bfa8           0x38          56   
-.text.__aeabi_dcmpgt       0x2bfe0           0x38          56   
-.text.__aeabi_dcmplt       0x2c018           0x38          56   
-.text.__pic32c_data_ini    0x2c050           0x34          52   
-.text.__stdio_exit         0x2c084           0x34          52   
-.text.__aeabi_f2d          0x2c0b8           0x34          52   
-.text.__aeabi_dcmpeq       0x2c0ec           0x32          50   
-.text                      0x2c120           0x30          48  App's exec code 
-.text.__pop_float          0x2c150           0x2a          42   
-.text.FPU_Configure        0x2c17a           0x28          40   
-.text.__uflow              0x2c1a2           0x28          40   
-.text.__string_out         0x2c1ca           0x28          40   
-.rodata                    0x2c1f2           0x24          36  Read-only const 
-.text.__aeabi_d2uiz        0x2c216           0x24          36   
-.rodata                    0x2c23a           0x24          36  Read-only const 
-.text.memcmp               0x2c25e           0x22          34   
-.text.__aeabi_i2d          0x2c280           0x22          34   
-.text.fma                  0x2c2a4           0x20          32   
-.rodata                    0x2c2c4           0x1f          31  Read-only const 
-.rodata                    0x2c2e4           0x1f          31  Read-only const 
-.rodata.str1.1             0x2c303           0x1f          31   
-.text.__dinit_copy         0x2c322           0x1e          30   
-.text.vfprintf             0x2c340           0x1c          28   
-.rodata.__SEGGER_RTL_fl    0x2c35c           0x1c          28   
-.text.__aeabi_ui2d         0x2c378           0x1c          28   
-.text.snprintf             0x2c394           0x1a          26   
-.text.memcpy               0x2c3b0           0x18          24   
-.text.strlen               0x2c3c8           0x18          24   
-.text.__shlim              0x2c3e0           0x18          24   
-.text.strtoull             0x2c3f8           0x16          22   
-.rodata                    0x2c40e           0x16          22  Read-only const 
-.rodata                    0x2c424           0x14          20  Read-only const 
-.text.memset               0x2c438           0x14          20   
-.text.strchr               0x2c44c           0x14          20   
-.text.strtoll              0x2c460           0x14          20   
-.text.strtoul              0x2c474           0x14          20   
-.text.strtol               0x2c488           0x14          20   
-.text.stpcpy               0x2c49c           0x14          20   
-.text.__dinit_clear        0x2c4b0           0x12          18   
-.text.tolower              0x2c4c2            0xe          14   
-.text.toupper              0x2c4d0            0xe          14   
-.text.strcpy               0x2c4de            0xc          12   
-.text.Startup_XC_Hooks     0x2c4ea            0xa          10   
-.text.NMI_Handler          0x2c4f4            0x8           8   
-.text.MemManage_Handler    0x2c4fc            0x8           8   
-.text.SVC_Handler          0x2c504            0x8           8   
-.text.DebugMon_Handler     0x2c50c            0x8           8   
-.text.__aeabi_dsub         0x2c514            0x8           8   
-.text.__tolower_l          0x2c51c            0x4           4   
-.text.__toupper_l          0x2c520            0x4           4   
-.text                      0x2c524            0x4           4  App's exec code 
-      Total ROM used  :     0x2c518      181528  34.6% of 0x80000
+.text                      0x1ea08         0x3684       13956  App's exec code 
+.text                      0x2208c         0x1560        5472  App's exec code 
+.text.__dummy_decompres    0x235ec            0x4           4   
+.text                      0x235f0          0xf20        3872  App's exec code 
+.dinit                     0x24510          0x900        2304   
+.text                      0x24e10          0x820        2080  App's exec code 
+.rodata                    0x25630          0x75c        1884  Read-only const 
+.text                      0x25d8c          0x628        1576  App's exec code 
+.text.strtoimax            0x263b4            0x4           4   
+.text.__fmt_fp             0x263b8          0x4cc        1228   
+.text.strtoumax            0x26884            0x4           4   
+.text.__fmt_a              0x26888          0x4a0        1184   
+.text                      0x26d28          0x494        1172  App's exec code 
+.text                      0x271bc          0x418        1048  App's exec code 
+.text.__intscan            0x275d4          0x3d4         980   
+.text.__printf_core        0x279a8          0x330         816   
+.rodata                    0x27cd8          0x325         805  Read-only const 
+.text                      0x28000          0x310         784  App's exec code 
+.text                      0x28310          0x300         768  App's exec code 
+.text                      0x28610          0x2a0         672  App's exec code 
+.text.atan                 0x288b0          0x254         596   
+.text                      0x28b04          0x250         592  App's exec code 
+.text                      0x28d54          0x250         592  App's exec code 
+.text.__aeabi_dadd         0x28fa4          0x23e         574   
+.text.Default_Handler      0x291e2            0x2           2   
+.text                      0x291e4          0x23c         572  App's exec code 
+.text.__aeabi_ddiv         0x29420          0x216         534   
+.text.__dummy_init_tls     0x29636            0x2           2   
+.text.atan2                0x29638          0x20c         524   
+.rodata                    0x29844          0x1ac         428  Read-only const 
+.text.tan                  0x299f0          0x1a4         420   
+.text                      0x29b94          0x198         408  App's exec code 
+.text.__toread_needs_st    0x29d2c            0x4           4   
+.text.acos                 0x29d30          0x174         372   
+.text                      0x29ea4          0x170         368  App's exec code 
+.text.__dummy_fmt3         0x2a014            0x4           4   
+.text.asin                 0x2a018          0x160         352   
+.text.fmod                 0x2a178          0x14c         332   
+.text.__dummy_fmt4         0x2a2c4            0x4           4   
+.text.cos                  0x2a2c8          0x138         312   
+.text.sqrt                 0x2a400          0x134         308   
+.text.__aeabi_dmul         0x2a534          0x130         304   
+.text.__fmt_x              0x2a664          0x122         290   
+.text.__dummy              0x2a786            0x2           2   
+.text.sin                  0x2a788          0x120         288   
+.text                      0x2a8a8          0x11c         284  App's exec code 
+.text.expf                 0x2a9c4          0x10c         268   
+.rodata                    0x2aad0          0x10a         266  Read-only const 
+.text.__dummy              0x2abda            0x2           2   
+.text                      0x2abdc          0x104         260  App's exec code 
+.rodata                    0x2ace0          0x100         256  Read-only const 
+.rodata.__SEGGER_RTL_ka    0x2ade0          0x100         256   
+.text.tanf                 0x2aee0           0xec         236   
+.text                      0x2afcc           0xd4         212  App's exec code 
+.text                      0x2b0a0           0xcc         204  App's exec code 
+.text.__pop_int            0x2b16c           0xc4         196   
+.text.floor                0x2b230           0xc4         196   
+.text.__SEGGER_RTL_floa    0x2b2f4           0xc4         196   
+.text.__fmt_d              0x2b3b8           0xa4         164   
+.text                      0x2b45c           0x9c         156  App's exec code 
+.text.__SEGGER_RTL_floa    0x2b4f8           0x88         136   
+.text                      0x2b580           0x84         132  App's exec code 
+.text.__pad                0x2b604           0x7c         124   
+.text.__cvt_u              0x2b680           0x78         120   
+.text.__fmt_o              0x2b6f8           0x72         114   
+.text.__pop_ptr            0x2b76a           0x70         112   
+.text.__tolower_l          0x2b7da            0x4           4   
+.rodata.__SEGGER_RTL_fl    0x2b7e0           0x70         112   
+.text.Reset_Handler        0x2b850           0x68         104   
+.text.__strchrnul          0x2b8b8           0x60          96   
+.text.vsnprintf            0x2b918           0x60          96   
+.rodata.__SEGGER_RTL_fl    0x2b978           0x60          96   
+.text.__libc_start_init    0x2b9d8           0x5c          92   
+.text.__shgetc             0x2ba34           0x58          88   
+.text.__fmt_s              0x2ba8c           0x58          88   
+.text.__fmt_u              0x2bae4           0x56          86   
+.text.ldexp                0x2bb3c           0x54          84   
+.text.strtox               0x2bb90           0x52          82   
+.text.__aeabi_d2f          0x2bbe2           0x4c          76   
+.text.__toread             0x2bc2e           0x4a          74   
+.text.__aeabi_d2iz         0x2bc78           0x4a          74   
+.text.CMCC_Configure       0x2bcc4           0x48          72   
+.text.atoi                 0x2bd0c           0x48          72   
+.text                      0x2bd54           0x40          64  App's exec code 
+.text                      0x2bd94           0x40          64  App's exec code 
+.text.memmove              0x2bdd4           0x40          64   
+.text.__dummy_fmts         0x2be14            0x4           4   
+.rodata.__SEGGER_RTL_fl    0x2be18           0x40          64   
+.text.__SEGGER_RTL_floa    0x2be58           0x40          64   
+.text.__aeabi_dcmple       0x2be98           0x3c          60   
+.text.__aeabi_dcmpge       0x2bed4           0x3c          60   
+.text.ldexpf               0x2bf10           0x3c          60   
+.text.strstr               0x2bf4c           0x38          56   
+.text.__fmt_state          0x2bf84           0x38          56   
+.text.__dummy1             0x2bfbc            0x4           4   
+.rodata.__SEGGER_RTL_fl    0x2bfc0           0x38          56   
+.text.__aeabi_dcmpgt       0x2bff8           0x38          56   
+.text.__aeabi_dcmplt       0x2c030           0x38          56   
+.text.__pic32c_data_ini    0x2c068           0x34          52   
+.text.__stdio_exit         0x2c09c           0x34          52   
+.text.__aeabi_f2d          0x2c0d0           0x34          52   
+.text.__aeabi_dcmpeq       0x2c104           0x32          50   
+.text                      0x2c138           0x30          48  App's exec code 
+.text.__pop_float          0x2c168           0x2a          42   
+.text.FPU_Configure        0x2c192           0x28          40   
+.text.__uflow              0x2c1ba           0x28          40   
+.text.__string_out         0x2c1e2           0x28          40   
+.rodata                    0x2c20a           0x24          36  Read-only const 
+.text.__aeabi_d2uiz        0x2c22e           0x24          36   
+.rodata                    0x2c252           0x24          36  Read-only const 
+.text.memcmp               0x2c276           0x22          34   
+.text.__aeabi_i2d          0x2c298           0x22          34   
+.text.fma                  0x2c2bc           0x20          32   
+.rodata                    0x2c2dc           0x1f          31  Read-only const 
+.rodata                    0x2c2fc           0x1f          31  Read-only const 
+.rodata.str1.1             0x2c31b           0x1f          31   
+.text.__dinit_copy         0x2c33a           0x1e          30   
+.text.vfprintf             0x2c358           0x1c          28   
+.rodata.__SEGGER_RTL_fl    0x2c374           0x1c          28   
+.text.__aeabi_ui2d         0x2c390           0x1c          28   
+.text.snprintf             0x2c3ac           0x1a          26   
+.text.memcpy               0x2c3c8           0x18          24   
+.text.strlen               0x2c3e0           0x18          24   
+.text.__shlim              0x2c3f8           0x18          24   
+.text.strtoull             0x2c410           0x16          22   
+.rodata                    0x2c426           0x16          22  Read-only const 
+.rodata                    0x2c43c           0x14          20  Read-only const 
+.text.memset               0x2c450           0x14          20   
+.text.strchr               0x2c464           0x14          20   
+.text.strtoll              0x2c478           0x14          20   
+.text.strtoul              0x2c48c           0x14          20   
+.text.strtol               0x2c4a0           0x14          20   
+.text.stpcpy               0x2c4b4           0x14          20   
+.text.__dinit_clear        0x2c4c8           0x12          18   
+.text.tolower              0x2c4da            0xe          14   
+.text.toupper              0x2c4e8            0xe          14   
+.text.strcpy               0x2c4f6            0xc          12   
+.text.Startup_XC_Hooks     0x2c502            0xa          10   
+.text.NMI_Handler          0x2c50c            0x8           8   
+.text.MemManage_Handler    0x2c514            0x8           8   
+.text.SVC_Handler          0x2c51c            0x8           8   
+.text.DebugMon_Handler     0x2c524            0x8           8   
+.text.__aeabi_dsub         0x2c52c            0x8           8   
+.text.__toupper_l          0x2c534            0x4           4   
+.text                      0x2c538            0x4           4  App's exec code 
+      Total ROM used  :     0x2c52c      181548  34.6% of 0x80000
         --------------------------------------------------------------------------
-         Total Program Memory used  :     0x2c518      181528  34.6% of 0x80000
+         Total Program Memory used  :     0x2c52c      181548  34.6% of 0x80000
         --------------------------------------------------------------------------
 
 
@@ -380,7 +380,7 @@ Microchip PIC32 Memory-Usage Report By Module
 --------------------------------------------------------------------------------
       125084         724           1      125809       1eb71    keyboard.o                      build/default/debug/keyboard.o
         1607           4       18561       20172        4ecc    Towers.o                        build/default/debug/Towers.o
-       15820         243         271       16334        3fce    windows.o                       build/default/debug/windows.o
+       15840         243         271       16354        3fe2    windows.o                       build/default/debug/windows.o
         5900         776         664        7340        1cac    A7672E.o                        build/default/debug/A7672E.o
         3872          40           0        3912         f48    Cosmos.o                        build/default/debug/Cosmos.o
         2885           0           8        2893         b4d    ILI9341.o                       build/default/debug/ILI9341.o
@@ -393,7 +393,7 @@ Microchip PIC32 Memory-Usage Report By Module
         1048           0           0        1048         418    SERCOM.o                        build/default/debug/SERCOM.o
          799          55         128         982         3d6    Sensors.o                       build/default/debug/Sensors.o
          784          32         136         952         3b8    DMA.o                           build/default/debug/DMA.o
-         868           0           0         868         364    ccOZuSXX.o                      C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+         868           0           0         868         364    cc5Megfx.o                      C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
          680           0           0         680         2a8    _udivmoddi4.o                   libgcc.a
          664           0           0         664         298    crc8.o                          build/default/debug/crc8.o
          572          64           1         637         27d    TCC.o                           build/default/debug/TCC.o
@@ -489,7 +489,7 @@ Microchip PIC32 Memory-Usage Report By Module
            0           0           4           4           4    __environ.o                     libg-musl.a
            0           0           4           4           4    __errno_location.o              libg-musl.a
 --------------------------------------------------------------------------------
-      181532        1996       19896      203424       31aa0    dist/default/debug/ATSAMD51G19A-WEATHER-STATION-V2.X.debug.elf
+      181552        1996       19896      203444       31ab4    dist/default/debug/ATSAMD51G19A-WEATHER-STATION-V2.X.debug.elf
 
 
 Discarded input sections
@@ -883,7 +883,7 @@ LOAD build/default/debug/LED.o
                 0x00000001                        __MPLAB_DEBUG = 0x1
                 0x00000001                        __DEBUG = 0x1
                 0x00000001                        __MPLAB_DEBUGGER_PK5 = 0x1
-LOAD C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+LOAD C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
 START GROUP
 LOAD C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a
 LOAD C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a
@@ -925,7 +925,7 @@ LOAD C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/t
                 0x00000000                        _sfixed = .
  *(.vectors .vectors.* .vectors_default .vectors_default.*)
  .vectors.default
-                0x00000000      0x260 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+                0x00000000      0x260 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
                 0x00000000                exception_table
  *(.isr_vector)
  *(.reset*)
@@ -1031,7 +1031,7 @@ LOAD data_init
  .note          0x00000270       0x18 build/default/debug/eeprom.o
  .note          0x00000288       0x18 build/default/debug/Sensors.o
  .note          0x000002a0       0x18 build/default/debug/LED.o
- .note          0x000002b8       0x18 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .note          0x000002b8       0x18 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .note          0x000002d0       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .note          0x000002e8       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .note          0x00000300       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1129,7 +1129,7 @@ LOAD data_init
  .ARM.attributes
                 0x00000466       0x34 build/default/debug/LED.o
  .ARM.attributes
-                0x0000049a       0x34 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+                0x0000049a       0x34 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .ARM.attributes
                 0x000004ce       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .ARM.attributes
@@ -1327,7 +1327,7 @@ LOAD data_init
  .comment       0x00000035       0x36 build/default/debug/eeprom.o
  .comment       0x00000035       0x36 build/default/debug/Sensors.o
  .comment       0x00000035       0x36 build/default/debug/LED.o
- .comment       0x00000035       0x36 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .comment       0x00000035       0x36 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .comment       0x00000035       0x36 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .comment       0x00000035       0x36 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .comment       0x00000035       0x36 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1419,7 +1419,7 @@ LOAD data_init
  .debug_info    0x0000f7bc      0x49c build/default/debug/eeprom.o
  .debug_info    0x0000fc58     0x15bf build/default/debug/Sensors.o
  .debug_info    0x00011217      0x257 build/default/debug/LED.o
- .debug_info    0x0001146e     0x1081 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .debug_info    0x0001146e     0x1081 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_info    0x000124ef      0x212 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_info    0x00012701       0xe1 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .debug_info    0x000127e2       0xff C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1488,7 +1488,7 @@ LOAD data_init
  .debug_abbrev  0x00001eb3      0x155 build/default/debug/eeprom.o
  .debug_abbrev  0x00002008      0x207 build/default/debug/Sensors.o
  .debug_abbrev  0x0000220f       0xaf build/default/debug/LED.o
- .debug_abbrev  0x000022be      0x1fb C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .debug_abbrev  0x000022be      0x1fb C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_abbrev  0x000024b9      0x156 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_abbrev  0x0000260f       0xa7 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .debug_abbrev  0x000026b6       0xaa C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1557,7 +1557,7 @@ LOAD data_init
  .debug_loc     0x00001f04      0x10a build/default/debug/eeprom.o
  .debug_loc     0x0000200e       0xc0 build/default/debug/Sensors.o
  .debug_loc     0x000020ce       0x44 build/default/debug/LED.o
- .debug_loc     0x00002112       0xb5 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .debug_loc     0x00002112       0xb5 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_loc     0x000021c7      0x113 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_loc     0x000022da      0x110 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .debug_loc     0x000023ea      0x10b C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1643,7 +1643,7 @@ LOAD data_init
  .debug_aranges
                 0x00000280       0x20 build/default/debug/LED.o
  .debug_aranges
-                0x000002a0       0x88 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+                0x000002a0       0x88 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_aranges
                 0x00000328       0x30 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_aranges
@@ -1735,7 +1735,7 @@ LOAD data_init
  .debug_aranges
                 0x00000940       0x20 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
-.debug_line     0x00000000     0xbc13
+.debug_line     0x00000000     0xbc1c
  .debug_line    0x00000000      0x1b2 build/default/debug/main.o
  .debug_line    0x000001b2      0x1aa build/default/debug/CLK.o
  .debug_line    0x0000035c      0x513 build/default/debug/ILI9341.o
@@ -1747,62 +1747,62 @@ LOAD data_init
  .debug_line    0x00001700      0x293 build/default/debug/TC.o
  .debug_line    0x00001993      0xd0a build/default/debug/A7672E.o
  .debug_line    0x0000269d      0x30d build/default/debug/RTC.o
- .debug_line    0x000029aa     0x1678 build/default/debug/windows.o
- .debug_line    0x00004022      0x543 build/default/debug/Cosmos.o
- .debug_line    0x00004565      0x1f4 build/default/debug/refraction.o
- .debug_line    0x00004759      0x34c build/default/debug/TCC.o
- .debug_line    0x00004aa5      0x4df build/default/debug/Towers.o
- .debug_line    0x00004f84      0x1b4 build/default/debug/RS485.o
- .debug_line    0x00005138      0x192 build/default/debug/crc8.o
- .debug_line    0x000052ca      0x1bb build/default/debug/eeprom.o
- .debug_line    0x00005485      0x368 build/default/debug/Sensors.o
- .debug_line    0x000057ed       0xfb build/default/debug/LED.o
- .debug_line    0x000058e8      0x462 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
- .debug_line    0x00005d4a      0x163 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
- .debug_line    0x00005ead       0xfa C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
- .debug_line    0x00005fa7      0x165 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
- .debug_line    0x0000610c      0x19b C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memmove.o)
- .debug_line    0x000062a7      0x162 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
- .debug_line    0x00006409      0x161 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strlen.o)
- .debug_line    0x0000656a      0x1d3 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strstr.o)
- .debug_line    0x0000673d       0xb2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchr.o)
- .debug_line    0x000067ef      0x1d6 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchrnul.o)
- .debug_line    0x000069c5      0x1da C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
- .debug_line    0x00006b9f       0xb5 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(libc.o)
- .debug_line    0x00006c54      0x29d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vsnprintf.o)
- .debug_line    0x00006ef1      0x154 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(snprintf.o)
- .debug_line    0x00007045      0x2ce C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
- .debug_line    0x00007313       0xfb C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__environ.o)
- .debug_line    0x0000740e       0x9a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__errno_location.o)
- .debug_line    0x000074a8      0x6ed C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(intscan.o)
- .debug_line    0x00007b95      0x23a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(shgetc.o)
- .debug_line    0x00007dcf      0x1d3 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__uflow.o)
- .debug_line    0x00007fa2      0x1d5 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vfprintf.o)
- .debug_line    0x00008177      0x213 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__toread.o)
- .debug_line    0x0000838a       0x99 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__io_fmt_needed.o)
- .debug_line    0x00008423      0x16c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_float.o)
- .debug_line    0x0000858f      0x23f C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_int.o)
- .debug_line    0x000087ce      0x1c4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_ptr.o)
- .debug_line    0x00008992      0x76a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
- .debug_line    0x000090fc      0x178 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
- .debug_line    0x00009274      0x17d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(atoi.o)
- .debug_line    0x000093f1      0x15d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(tolower.o)
- .debug_line    0x0000954e      0x765 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_a.o)
- .debug_line    0x00009cb3      0x217 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_d.o)
- .debug_line    0x00009eca      0x76b C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_fp.o)
- .debug_line    0x0000a635      0x1b2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_o.o)
- .debug_line    0x0000a7e7      0x1f5 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_s.o)
- .debug_line    0x0000a9dc      0x191 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_u.o)
- .debug_line    0x0000ab6d      0x304 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_x.o)
- .debug_line    0x0000ae71      0x15d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(toupper.o)
- .debug_line    0x0000afce      0x1de C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__cvt_u.o)
- .debug_line    0x0000b1ac       0xab C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strcpy.o)
- .debug_line    0x0000b257      0x14e C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(stpcpy.o)
- .debug_line    0x0000b3a5       0x85 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
- .debug_line    0x0000b42a      0x522 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
- .debug_line    0x0000b94c       0x85 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
- .debug_line    0x0000b9d1      0x11c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
- .debug_line    0x0000baed      0x126 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+ .debug_line    0x000029aa     0x1681 build/default/debug/windows.o
+ .debug_line    0x0000402b      0x543 build/default/debug/Cosmos.o
+ .debug_line    0x0000456e      0x1f4 build/default/debug/refraction.o
+ .debug_line    0x00004762      0x34c build/default/debug/TCC.o
+ .debug_line    0x00004aae      0x4df build/default/debug/Towers.o
+ .debug_line    0x00004f8d      0x1b4 build/default/debug/RS485.o
+ .debug_line    0x00005141      0x192 build/default/debug/crc8.o
+ .debug_line    0x000052d3      0x1bb build/default/debug/eeprom.o
+ .debug_line    0x0000548e      0x368 build/default/debug/Sensors.o
+ .debug_line    0x000057f6       0xfb build/default/debug/LED.o
+ .debug_line    0x000058f1      0x462 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+ .debug_line    0x00005d53      0x163 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+ .debug_line    0x00005eb6       0xfa C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
+ .debug_line    0x00005fb0      0x165 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+ .debug_line    0x00006115      0x19b C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memmove.o)
+ .debug_line    0x000062b0      0x162 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+ .debug_line    0x00006412      0x161 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strlen.o)
+ .debug_line    0x00006573      0x1d3 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strstr.o)
+ .debug_line    0x00006746       0xb2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchr.o)
+ .debug_line    0x000067f8      0x1d6 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchrnul.o)
+ .debug_line    0x000069ce      0x1da C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
+ .debug_line    0x00006ba8       0xb5 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(libc.o)
+ .debug_line    0x00006c5d      0x29d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vsnprintf.o)
+ .debug_line    0x00006efa      0x154 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(snprintf.o)
+ .debug_line    0x0000704e      0x2ce C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+ .debug_line    0x0000731c       0xfb C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__environ.o)
+ .debug_line    0x00007417       0x9a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__errno_location.o)
+ .debug_line    0x000074b1      0x6ed C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(intscan.o)
+ .debug_line    0x00007b9e      0x23a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(shgetc.o)
+ .debug_line    0x00007dd8      0x1d3 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__uflow.o)
+ .debug_line    0x00007fab      0x1d5 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vfprintf.o)
+ .debug_line    0x00008180      0x213 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__toread.o)
+ .debug_line    0x00008393       0x99 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__io_fmt_needed.o)
+ .debug_line    0x0000842c      0x16c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_float.o)
+ .debug_line    0x00008598      0x23f C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_int.o)
+ .debug_line    0x000087d7      0x1c4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_ptr.o)
+ .debug_line    0x0000899b      0x76a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+ .debug_line    0x00009105      0x178 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
+ .debug_line    0x0000927d      0x17d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(atoi.o)
+ .debug_line    0x000093fa      0x15d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(tolower.o)
+ .debug_line    0x00009557      0x765 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_a.o)
+ .debug_line    0x00009cbc      0x217 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_d.o)
+ .debug_line    0x00009ed3      0x76b C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_fp.o)
+ .debug_line    0x0000a63e      0x1b2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_o.o)
+ .debug_line    0x0000a7f0      0x1f5 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_s.o)
+ .debug_line    0x0000a9e5      0x191 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_u.o)
+ .debug_line    0x0000ab76      0x304 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_x.o)
+ .debug_line    0x0000ae7a      0x15d C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(toupper.o)
+ .debug_line    0x0000afd7      0x1de C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__cvt_u.o)
+ .debug_line    0x0000b1b5       0xab C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strcpy.o)
+ .debug_line    0x0000b260      0x14e C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(stpcpy.o)
+ .debug_line    0x0000b3ae       0x85 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+ .debug_line    0x0000b433      0x522 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+ .debug_line    0x0000b955       0x85 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+ .debug_line    0x0000b9da      0x11c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+ .debug_line    0x0000baf6      0x126 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
 
 .debug_str      0x00000000     0x5a79
  .debug_str     0x00000000     0x5a79 build/default/debug/main.o
@@ -1827,7 +1827,7 @@ LOAD data_init
  .debug_str     0x00005a79      0x4c8 build/default/debug/eeprom.o
  .debug_str     0x00005a79      0x9da build/default/debug/Sensors.o
  .debug_str     0x00005a79      0x3a0 build/default/debug/LED.o
- .debug_str     0x00005a79     0x10d8 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .debug_str     0x00005a79     0x10d8 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_str     0x00005a79      0x2f6 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_str     0x00005a79      0x240 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .debug_str     0x00005a79      0x256 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1896,7 +1896,7 @@ LOAD data_init
  .debug_frame   0x00001028       0x84 build/default/debug/eeprom.o
  .debug_frame   0x000010ac       0x70 build/default/debug/Sensors.o
  .debug_frame   0x0000111c       0x30 build/default/debug/LED.o
- .debug_frame   0x0000114c      0x118 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .debug_frame   0x0000114c      0x118 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_frame   0x00001264       0x4c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_frame   0x000012b0       0x30 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .debug_frame   0x000012e0       0x20 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -1942,7 +1942,7 @@ LOAD data_init
 .debug_ranges   0x00000000      0x618
  .debug_ranges  0x00000000       0x30 build/default/debug/A7672E.o
  .debug_ranges  0x00000030      0x130 build/default/debug/windows.o
- .debug_ranges  0x00000160       0x78 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .debug_ranges  0x00000160       0x78 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
  .debug_ranges  0x000001d8       0x20 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
  .debug_ranges  0x000001f8       0x10 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
  .debug_ranges  0x00000208       0x10 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
@@ -2284,7 +2284,7 @@ LOAD data_init
  .bss           0x00000000        0x0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
 
 .bss%z48        0x00000000        0x0
- .bss           0x00000000        0x0 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .bss           0x00000000        0x0 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
 
 .bss%z49        0x00000000        0x0
  .bss           0x00000000        0x0 build/default/debug/LED.o
@@ -2529,7 +2529,7 @@ LOAD data_init
  .data          0x00000000        0x0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
 
 .data%z109      0x00000000        0x0
- .data          0x00000000        0x0 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .data          0x00000000        0x0 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
 
 .data%z110      0x00000000        0x0
  .data          0x00000000        0x0 build/default/debug/LED.o
@@ -2572,991 +2572,991 @@ LOAD data_init
                 0x00000288                keypad_digits_240x130
                 0x0000f648                keypad_letters_240x130
 
-.text%33        0x0001ea08     0x3670
- .text          0x0001ea08     0x3670 build/default/debug/windows.o
+.text%33        0x0001ea08     0x3684
+ .text          0x0001ea08     0x3684 build/default/debug/windows.o
                 0x0001ea08                digits_to_number
                 0x0001ea4a                UserInterface
 
-.text%34        0x00022078     0x1560
- .text          0x00022078     0x1560 build/default/debug/A7672E.o
-                0x00022078                normalize_at_response
-                0x00022124                remove_echo
-                0x00022170                extract_at_response
-                0x00022206                terminal_header
-                0x00022240                process_and_print
-                0x000222ba                fast_atoi
-                0x00022302                fast_atof_1e7
-                0x000223bc                is_leap_year
-                0x00022428                days_in_month
-                0x0002246c                day_of_week
-                0x00022500                last_sunday
-                0x0002255e                is_dst
-                0x0002261a                apply_timezone_with_dst
-                0x00022668                apply_timezone
-                0x0002279a                is_time_correct
-                0x00022810                parse_gnss_data
-                0x00022b1c                parse_gsm_datetime
-                0x00022c74                extract_gsm_time
-                0x00022cca                extract_rssi
-                0x00022d34                extract_reg_status
-                0x00022d7c                A7672EPowerUpRead
-                0x00022e28                A7672ESetUp
-                0x00022f30                A7672EInit
-                0x00022ff8                A7672E_GO_WORK
+.text%34        0x0002208c     0x1560
+ .text          0x0002208c     0x1560 build/default/debug/A7672E.o
+                0x0002208c                normalize_at_response
+                0x00022138                remove_echo
+                0x00022184                extract_at_response
+                0x0002221a                terminal_header
+                0x00022254                process_and_print
+                0x000222ce                fast_atoi
+                0x00022316                fast_atof_1e7
+                0x000223d0                is_leap_year
+                0x0002243c                days_in_month
+                0x00022480                day_of_week
+                0x00022514                last_sunday
+                0x00022572                is_dst
+                0x0002262e                apply_timezone_with_dst
+                0x0002267c                apply_timezone
+                0x000227ae                is_time_correct
+                0x00022824                parse_gnss_data
+                0x00022b30                parse_gsm_datetime
+                0x00022c88                extract_gsm_time
+                0x00022cde                extract_rssi
+                0x00022d48                extract_reg_status
+                0x00022d90                A7672EPowerUpRead
+                0x00022e3c                A7672ESetUp
+                0x00022f44                A7672EInit
+                0x0002300c                A7672E_GO_WORK
 
-.text%35        0x000235d8      0xf20
- .text          0x000235d8      0xf20 build/default/debug/Cosmos.o
-                0x000235d8                is_daylight_saving_time
-                0x000236c8                calculate_julian_day
-                0x0002386c                calculate_solar_mean_anomaly
-                0x00023908                calculate_equation_of_center
-                0x00023a7c                calculate_apparent_longitude
-                0x00023b40                calculate_obliquity
-                0x00023c18                calculate_declination
-                0x00023cc0                calculate_equation_of_time
-                0x00023f54                calculate_solar_position
+.text%35        0x000235f0      0xf20
+ .text          0x000235f0      0xf20 build/default/debug/Cosmos.o
+                0x000235f0                is_daylight_saving_time
+                0x000236e0                calculate_julian_day
+                0x00023884                calculate_solar_mean_anomaly
+                0x00023920                calculate_equation_of_center
+                0x00023a94                calculate_apparent_longitude
+                0x00023b58                calculate_obliquity
+                0x00023c30                calculate_declination
+                0x00023cd8                calculate_equation_of_time
+                0x00023f6c                calculate_solar_position
 
-.dinit%36       0x000244f8      0x900
- .dinit         0x000244f8      0x900 data_init
+.dinit%36       0x00024510      0x900
+ .dinit         0x00024510      0x900 data_init
 
-.text%37        0x00024df8      0x820
- .text          0x00024df8      0x820 build/default/debug/ILI9341.o
-                0x00024df8                ili9341_CMD
-                0x00024e34                ili9341_DATA
-                0x00024e70                ILI9341_init
-                0x00024f24                ILI9341_draw_image_DMA
-                0x00024f56                ILI9341_fill_ALL_color_DMA
-                0x00024f8e                ILI9341_fill_PART_color_DMA
-                0x00024fda                ili9341_set_address_window
-                0x00025038                ili9341_draw_pixel
-                0x00025078                ili9341_draw_char
-                0x00025144                ili9341_draw_text
-                0x00025184                ili9341_draw_text_wrap
-                0x00025208                normalize_newlines
-                0x0002527e                ILI9341_draw_formatted_line
-                0x000253dc                ILI9341_draw_colored_line
-                0x000254ba                ili9341_draw_rect
-                0x000255bc                ili9341_sleep
+.text%37        0x00024e10      0x820
+ .text          0x00024e10      0x820 build/default/debug/ILI9341.o
+                0x00024e10                ili9341_CMD
+                0x00024e4c                ili9341_DATA
+                0x00024e88                ILI9341_init
+                0x00024f3c                ILI9341_draw_image_DMA
+                0x00024f6e                ILI9341_fill_ALL_color_DMA
+                0x00024fa6                ILI9341_fill_PART_color_DMA
+                0x00024ff2                ili9341_set_address_window
+                0x00025050                ili9341_draw_pixel
+                0x00025090                ili9341_draw_char
+                0x0002515c                ili9341_draw_text
+                0x0002519c                ili9341_draw_text_wrap
+                0x00025220                normalize_newlines
+                0x00025296                ILI9341_draw_formatted_line
+                0x000253f4                ILI9341_draw_colored_line
+                0x000254d2                ili9341_draw_rect
+                0x000255d4                ili9341_sleep
 
-.rodata%38      0x00025618      0x75c
- .rodata        0x00025618      0x75c build/default/debug/windows.o
+.rodata%38      0x00025630      0x75c
+ .rodata        0x00025630      0x75c build/default/debug/windows.o
 
-.text%39        0x00025d74      0x628
- .text          0x00025d74      0x628 build/default/debug/Towers.o
-                0x00025d74                Towers_init
-                0x00025dd4                fast_atoi_hex
-                0x00025e7a                Tower_COM_DATA_Parser
-                0x0002616c                Tower_COM_sequence
-                0x0002630c                Tower_COM
+.text%39        0x00025d8c      0x628
+ .text          0x00025d8c      0x628 build/default/debug/Towers.o
+                0x00025d8c                Towers_init
+                0x00025dec                fast_atoi_hex
+                0x00025e92                Tower_COM_DATA_Parser
+                0x00026184                Tower_COM_sequence
+                0x00026324                Tower_COM
 
 .text.__fmt_fp%40
-                0x000263a0      0x4cc
+                0x000263b8      0x4cc
  .text.__fmt_fp
-                0x000263a0      0x4cc C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_fp.o)
-                0x000263a0                __fmt_f_needed
-                0x000263a0                __fmt_fp
+                0x000263b8      0x4cc C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_fp.o)
+                0x000263b8                __fmt_f_needed
+                0x000263b8                __fmt_fp
 
 .text.__fmt_a%41
-                0x00026870      0x4a0
- .text.__fmt_a  0x00026870      0x4a0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_a.o)
-                0x00026870                __fmt_a_needed
-                0x00026870                __fmt_a
+                0x00026888      0x4a0
+ .text.__fmt_a  0x00026888      0x4a0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_a.o)
+                0x00026888                __fmt_a_needed
+                0x00026888                __fmt_a
 
-.text%42        0x00026d10      0x494
- .text          0x00026d10      0x494 build/default/debug/refraction.o
-                0x00026d10                correct_solar_angles
-                0x00026ff8                apply_altitude_dip
-                0x00027168                apply_all_elevation_modifies
+.text%42        0x00026d28      0x494
+ .text          0x00026d28      0x494 build/default/debug/refraction.o
+                0x00026d28                correct_solar_angles
+                0x00027010                apply_altitude_dip
+                0x00027180                apply_all_elevation_modifies
 
-.text%43        0x000271a4      0x418
- .text          0x000271a4      0x418 build/default/debug/SERCOM.o
-                0x000271a4                GCLK1_SERCOM_SPIM_core_init
-                0x00027214                GCLK2_SERCOM_USARTM_core_init
-                0x00027240                SERCOM_init
-                0x00027498                SPI0_Transfer_32b_HW
-                0x00027500                SPI0_Baud_Switch
-                0x00027568                swap_and_align
-                0x00027598                SERCOM_init_all
+.text%43        0x000271bc      0x418
+ .text          0x000271bc      0x418 build/default/debug/SERCOM.o
+                0x000271bc                GCLK1_SERCOM_SPIM_core_init
+                0x0002722c                GCLK2_SERCOM_USARTM_core_init
+                0x00027258                SERCOM_init
+                0x000274b0                SPI0_Transfer_32b_HW
+                0x00027518                SPI0_Baud_Switch
+                0x00027580                swap_and_align
+                0x000275b0                SERCOM_init_all
 
 .text.__intscan%44
-                0x000275bc      0x3d4
+                0x000275d4      0x3d4
  .text.__intscan
-                0x000275bc      0x3d4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(intscan.o)
-                0x000275bc                __intscan
+                0x000275d4      0x3d4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(intscan.o)
+                0x000275d4                __intscan
 
 .text.__printf_core%45
-                0x00027990      0x330
+                0x000279a8      0x330
  .text.__printf_core
-                0x00027990      0x330 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
-                0x00027990                __printf_core
+                0x000279a8      0x330 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x000279a8                __printf_core
 
-.rodata%46      0x00027cc0      0x325
- .rodata        0x00027cc0      0x325 build/default/debug/ILI9341.o
-                0x00027cc0                font5x7
+.rodata%46      0x00027cd8      0x325
+ .rodata        0x00027cd8      0x325 build/default/debug/ILI9341.o
+                0x00027cd8                font5x7
 
-.text%47        0x00027fe8      0x310
- .text          0x00027fe8      0x310 build/default/debug/DMA.o
-                0x00027fe8                DMA_core_init
-                0x00028028                DMA_SPI_LCD_TX_init
-                0x00028050                DMA_SPI_LCD_send_area
-                0x00028178                DMA_USART_RS485_RX_init
-                0x000281c0                DMA_USART_RS485_Storage_init
-                0x0002826c                DMA_USART_RS485_Enable
-                0x000282d4                DMA_init_all
+.text%47        0x00028000      0x310
+ .text          0x00028000      0x310 build/default/debug/DMA.o
+                0x00028000                DMA_core_init
+                0x00028040                DMA_SPI_LCD_TX_init
+                0x00028068                DMA_SPI_LCD_send_area
+                0x00028190                DMA_USART_RS485_RX_init
+                0x000281d8                DMA_USART_RS485_Storage_init
+                0x00028284                DMA_USART_RS485_Enable
+                0x000282ec                DMA_init_all
 
-.text%48        0x000282f8      0x300
- .text          0x000282f8      0x300 build/default/debug/Sensors.o
-                0x000282f8                WindDirNames
-                0x00028374                Sensors_parser
-                0x0002852c                Sensors_COM
+.text%48        0x00028310      0x300
+ .text          0x00028310      0x300 build/default/debug/Sensors.o
+                0x00028310                WindDirNames
+                0x0002838c                Sensors_parser
+                0x00028544                Sensors_COM
 
-.text%49        0x000285f8      0x2a0
- .text          0x000285f8      0x2a0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
-                0x000285f8                __udivmoddi4
+.text%49        0x00028610      0x2a0
+ .text          0x00028610      0x2a0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_udivmoddi4.o)
+                0x00028610                __udivmoddi4
 
-.text.atan%50   0x00028898      0x254
- .text.atan     0x00028898      0x254 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(atan.o)
-                0x00028898                atan
+.text.atan%50   0x000288b0      0x254
+ .text.atan     0x000288b0      0x254 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(atan.o)
+                0x000288b0                atan
 
-.text%51        0x00028aec      0x250
- .text          0x00028aec      0x250 build/default/debug/XPT2046.o
-                0x00028aec                XPT2046_Read
-                0x00028b60                XPT2046_Read_All
-                0x00028ca8                XPT2046_switch
+.text%51        0x00028b04      0x250
+ .text          0x00028b04      0x250 build/default/debug/XPT2046.o
+                0x00028b04                XPT2046_Read
+                0x00028b78                XPT2046_Read_All
+                0x00028cc0                XPT2046_switch
 
-.text%52        0x00028d3c      0x250
- .text          0x00028d3c      0x250 build/default/debug/RTC.o
-                0x00028d3c                RTC_init_calendar
-                0x00028db8                RTC_read_sys_time
-                0x00028dd0                RTC_read_date_and_time
-                0x00028e44                datetime_to_RTC_format
-                0x00028eac                RTC_date_and_time_sync
-                0x00028f24                RTC_date_and_time_update
+.text%52        0x00028d54      0x250
+ .text          0x00028d54      0x250 build/default/debug/RTC.o
+                0x00028d54                RTC_init_calendar
+                0x00028dd0                RTC_read_sys_time
+                0x00028de8                RTC_read_date_and_time
+                0x00028e5c                datetime_to_RTC_format
+                0x00028ec4                RTC_date_and_time_sync
+                0x00028f3c                RTC_date_and_time_update
 
 .text.__aeabi_dadd%53
-                0x00028f8c      0x23e
+                0x00028fa4      0x23e
  .text.__aeabi_dadd
-                0x00028f8c      0x23e C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dadd.o)
-                0x00028f8c                __aeabi_dadd
+                0x00028fa4      0x23e C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dadd.o)
+                0x00028fa4                __aeabi_dadd
 
-.text%54        0x000291cc      0x23c
- .text          0x000291cc      0x23c build/default/debug/TCC.o
-                0x000291cc                TCC0_init
-                0x00029264                TCC0_OFF
-                0x00029294                TCC0_ON
-                0x000292f8                TCC0_CHECKER
+.text%54        0x000291e4      0x23c
+ .text          0x000291e4      0x23c build/default/debug/TCC.o
+                0x000291e4                TCC0_init
+                0x0002927c                TCC0_OFF
+                0x000292ac                TCC0_ON
+                0x00029310                TCC0_CHECKER
 
 .text.__aeabi_ddiv%55
-                0x00029408      0x216
+                0x00029420      0x216
  .text.__aeabi_ddiv
-                0x00029408      0x216 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_ddiv.o)
-                0x00029408                __aeabi_ddiv
+                0x00029420      0x216 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_ddiv.o)
+                0x00029420                __aeabi_ddiv
 
-.text.atan2%56  0x00029620      0x20c
- .text.atan2    0x00029620      0x20c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(atan2.o)
-                0x00029620                atan2
+.text.atan2%56  0x00029638      0x20c
+ .text.atan2    0x00029638      0x20c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(atan2.o)
+                0x00029638                atan2
 
-.rodata%57      0x0002982c      0x1ac
- .rodata        0x0002982c      0x1ac build/default/debug/A7672E.o
+.rodata%57      0x00029844      0x1ac
+ .rodata        0x00029844      0x1ac build/default/debug/A7672E.o
 
-.text.tan%58    0x000299d8      0x1a4
- .text.tan      0x000299d8      0x1a4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(tan.o)
-                0x000299d8                tan
+.text.tan%58    0x000299f0      0x1a4
+ .text.tan      0x000299f0      0x1a4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(tan.o)
+                0x000299f0                tan
 
-.text%59        0x00029b7c      0x198
- .text          0x00029b7c      0x198 build/default/debug/crc8.o
-                0x00029b7c                TowerCRC
-                0x00029c6c                crc8_cdma2000
-                0x00029cb8                verify_crc8_cdma2000
+.text%59        0x00029b94      0x198
+ .text          0x00029b94      0x198 build/default/debug/crc8.o
+                0x00029b94                TowerCRC
+                0x00029c84                crc8_cdma2000
+                0x00029cd0                verify_crc8_cdma2000
 
-.text.acos%60   0x00029d18      0x174
- .text.acos     0x00029d18      0x174 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(acos.o)
-                0x00029d18                acos
+.text.acos%60   0x00029d30      0x174
+ .text.acos     0x00029d30      0x174 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(acos.o)
+                0x00029d30                acos
 
-.text%61        0x00029e8c      0x170
- .text          0x00029e8c      0x170 build/default/debug/TC.o
-                0x00029e8c                GCLK3_SERCOM_TC_core_init
-                0x00029eb8                TC0_init
-                0x00029f34                TC0_OFF
-                0x00029f64                TC0_ON
-                0x00029fcc                TC0_CHECKER
+.text%61        0x00029ea4      0x170
+ .text          0x00029ea4      0x170 build/default/debug/TC.o
+                0x00029ea4                GCLK3_SERCOM_TC_core_init
+                0x00029ed0                TC0_init
+                0x00029f4c                TC0_OFF
+                0x00029f7c                TC0_ON
+                0x00029fe4                TC0_CHECKER
 
-.text.asin%62   0x0002a000      0x160
- .text.asin     0x0002a000      0x160 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(asin.o)
-                0x0002a000                asin
+.text.asin%62   0x0002a018      0x160
+ .text.asin     0x0002a018      0x160 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(asin.o)
+                0x0002a018                asin
 
-.text.fmod%63   0x0002a160      0x14c
- .text.fmod     0x0002a160      0x14c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(fmod.o)
-                0x0002a160                fmod
+.text.fmod%63   0x0002a178      0x14c
+ .text.fmod     0x0002a178      0x14c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(fmod.o)
+                0x0002a178                fmod
 
-.text.cos%64    0x0002a2b0      0x138
- .text.cos      0x0002a2b0      0x138 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(cos.o)
-                0x0002a2b0                cos
+.text.cos%64    0x0002a2c8      0x138
+ .text.cos      0x0002a2c8      0x138 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(cos.o)
+                0x0002a2c8                cos
 
-.text.sqrt%65   0x0002a3e8      0x134
- .text.sqrt     0x0002a3e8      0x134 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(sqrt.o)
-                0x0002a3e8                sqrt
+.text.sqrt%65   0x0002a400      0x134
+ .text.sqrt     0x0002a400      0x134 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(sqrt.o)
+                0x0002a400                sqrt
 
 .text.__aeabi_dmul%66
-                0x0002a51c      0x130
+                0x0002a534      0x130
  .text.__aeabi_dmul
-                0x0002a51c      0x130 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dmul.o)
-                0x0002a51c                __aeabi_dmul
+                0x0002a534      0x130 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dmul.o)
+                0x0002a534                __aeabi_dmul
 
 .text.__fmt_x%67
-                0x0002a64c      0x122
- .text.__fmt_x  0x0002a64c      0x122 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_x.o)
-                0x0002a64c                __fmt_x_needed
-                0x0002a64c                __fmt_x
+                0x0002a664      0x122
+ .text.__fmt_x  0x0002a664      0x122 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_x.o)
+                0x0002a664                __fmt_x_needed
+                0x0002a664                __fmt_x
 
-.text.sin%68    0x0002a770      0x120
- .text.sin      0x0002a770      0x120 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(sin.o)
-                0x0002a770                sin
+.text.sin%68    0x0002a788      0x120
+ .text.sin      0x0002a788      0x120 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(sin.o)
+                0x0002a788                sin
 
-.text%69        0x0002a890      0x11c
- .text          0x0002a890      0x11c build/default/debug/keyboard.o
-                0x0002a890                draw_keyboard
-                0x0002a930                reopen_keyboard
-                0x0002a94c                Keyboard_SetType
+.text%69        0x0002a8a8      0x11c
+ .text          0x0002a8a8      0x11c build/default/debug/keyboard.o
+                0x0002a8a8                draw_keyboard
+                0x0002a948                reopen_keyboard
+                0x0002a964                Keyboard_SetType
 
-.text.expf%70   0x0002a9ac      0x10c
- .text.expf     0x0002a9ac      0x10c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(expf.o)
-                0x0002a9ac                expf
+.text.expf%70   0x0002a9c4      0x10c
+ .text.expf     0x0002a9c4      0x10c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(expf.o)
+                0x0002a9c4                expf
 
-.rodata%71      0x0002aab8      0x10a
- .rodata        0x0002aab8      0x10a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(intscan.o)
+.rodata%71      0x0002aad0      0x10a
+ .rodata        0x0002aad0      0x10a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(intscan.o)
 
-.text%72        0x0002abc4      0x104
- .text          0x0002abc4      0x104 build/default/debug/eeprom.o
-                0x0002abc4                EEPROM_Write
-                0x0002ac2c                EEPROM_Read
-                0x0002ac88                EEPROM_Check
+.text%72        0x0002abdc      0x104
+ .text          0x0002abdc      0x104 build/default/debug/eeprom.o
+                0x0002abdc                EEPROM_Write
+                0x0002ac44                EEPROM_Read
+                0x0002aca0                EEPROM_Check
 
-.rodata%73      0x0002acc8      0x100
- .rodata        0x0002acc8      0x100 build/default/debug/crc8.o
-                0x0002acc8                crc8_table
+.rodata%73      0x0002ace0      0x100
+ .rodata        0x0002ace0      0x100 build/default/debug/crc8.o
+                0x0002ace0                crc8_table
 
 .rodata.__SEGGER_RTL_kahan_aT2%74
-                0x0002adc8      0x100
+                0x0002ade0      0x100
  .rodata.__SEGGER_RTL_kahan_aT2
-                0x0002adc8      0x100 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_kahan_aT2.o)
-                0x0002adc8                __SEGGER_RTL_kahan_aT2
+                0x0002ade0      0x100 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_kahan_aT2.o)
+                0x0002ade0                __SEGGER_RTL_kahan_aT2
 
-.text.tanf%75   0x0002aec8       0xec
- .text.tanf     0x0002aec8       0xec C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(tanf.o)
-                0x0002aec8                tanf
+.text.tanf%75   0x0002aee0       0xec
+ .text.tanf     0x0002aee0       0xec C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(tanf.o)
+                0x0002aee0                tanf
 
-.text%76        0x0002afb4       0xd4
- .text          0x0002afb4       0xd4 build/default/debug/RS485.o
-                0x0002afb4                USART_RS485_write_str
-                0x0002b02a                USART_RS485_printf
+.text%76        0x0002afcc       0xd4
+ .text          0x0002afcc       0xd4 build/default/debug/RS485.o
+                0x0002afcc                USART_RS485_write_str
+                0x0002b042                USART_RS485_printf
 
-.text%77        0x0002b088       0xcc
- .text          0x0002b088       0xcc build/default/debug/GPIO.o
-                0x0002b088                GPIO_init
+.text%77        0x0002b0a0       0xcc
+ .text          0x0002b0a0       0xcc build/default/debug/GPIO.o
+                0x0002b0a0                GPIO_init
 
 .text.__pop_int%78
-                0x0002b154       0xc4
+                0x0002b16c       0xc4
  .text.__pop_int
-                0x0002b154       0xc4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_int.o)
-                0x0002b154                __pop_int_needed
-                0x0002b154                __pop_int
+                0x0002b16c       0xc4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_int.o)
+                0x0002b16c                __pop_int_needed
+                0x0002b16c                __pop_int
 
-.text.floor%79  0x0002b218       0xc4
- .text.floor    0x0002b218       0xc4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(floor.o)
-                0x0002b218                floor
+.text.floor%79  0x0002b230       0xc4
+ .text.floor    0x0002b230       0xc4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(floor.o)
+                0x0002b230                floor
 
 .text.__SEGGER_RTL_float64_PolyEvalP%80
-                0x0002b2dc       0xc4
+                0x0002b2f4       0xc4
  .text.__SEGGER_RTL_float64_PolyEvalP
-                0x0002b2dc       0xc4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_PolyEvalP.o)
-                0x0002b2dc                __SEGGER_RTL_float64_PolyEvalP
+                0x0002b2f4       0xc4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_PolyEvalP.o)
+                0x0002b2f4                __SEGGER_RTL_float64_PolyEvalP
 
 .text.__fmt_d%81
-                0x0002b3a0       0xa4
- .text.__fmt_d  0x0002b3a0       0xa4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_d.o)
-                0x0002b3a0                __fmt_d
-                0x0002b3a0                __fmt_d_needed
+                0x0002b3b8       0xa4
+ .text.__fmt_d  0x0002b3b8       0xa4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_d.o)
+                0x0002b3b8                __fmt_d
+                0x0002b3b8                __fmt_d_needed
 
-.text%82        0x0002b444       0x9c
- .text          0x0002b444       0x9c build/default/debug/main.o
-                0x0002b444                main
+.text%82        0x0002b45c       0x9c
+ .text          0x0002b45c       0x9c build/default/debug/main.o
+                0x0002b45c                main
 
 .text.__SEGGER_RTL_float64_PolyEvalQ%83
-                0x0002b4e0       0x88
+                0x0002b4f8       0x88
  .text.__SEGGER_RTL_float64_PolyEvalQ
-                0x0002b4e0       0x88 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_PolyEvalQ.o)
-                0x0002b4e0                __SEGGER_RTL_float64_PolyEvalQ
+                0x0002b4f8       0x88 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_PolyEvalQ.o)
+                0x0002b4f8                __SEGGER_RTL_float64_PolyEvalQ
 
-.text%84        0x0002b568       0x84
- .text          0x0002b568       0x84 build/default/debug/CLK.o
-                0x0002b568                cpu_120Mhz_DPLL0_XOSC1_init
+.text%84        0x0002b580       0x84
+ .text          0x0002b580       0x84 build/default/debug/CLK.o
+                0x0002b580                cpu_120Mhz_DPLL0_XOSC1_init
 
-.text.__pad%85  0x0002b5ec       0x7c
- .text.__pad    0x0002b5ec       0x7c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
-                0x0002b5ec                __pad
+.text.__pad%85  0x0002b604       0x7c
+ .text.__pad    0x0002b604       0x7c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002b604                __pad
 
 .text.__cvt_u%86
-                0x0002b668       0x78
- .text.__cvt_u  0x0002b668       0x78 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__cvt_u.o)
-                0x0002b668                __cvt_u
+                0x0002b680       0x78
+ .text.__cvt_u  0x0002b680       0x78 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__cvt_u.o)
+                0x0002b680                __cvt_u
 
 .text.__fmt_o%87
-                0x0002b6e0       0x72
- .text.__fmt_o  0x0002b6e0       0x72 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_o.o)
-                0x0002b6e0                __fmt_o
-                0x0002b6e0                __fmt_o_needed
+                0x0002b6f8       0x72
+ .text.__fmt_o  0x0002b6f8       0x72 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_o.o)
+                0x0002b6f8                __fmt_o
+                0x0002b6f8                __fmt_o_needed
 
 .text.__pop_ptr%88
-                0x0002b752       0x70
+                0x0002b76a       0x70
  .text.__pop_ptr
-                0x0002b752       0x70 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_ptr.o)
-                0x0002b752                __pop_ptr
-                0x0002b752                __pop_ptr_needed
+                0x0002b76a       0x70 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_ptr.o)
+                0x0002b76a                __pop_ptr
+                0x0002b76a                __pop_ptr_needed
 
 .rodata.__SEGGER_RTL_float64_ASinACos%89
-                0x0002b7c8       0x70
+                0x0002b7e0       0x70
  .rodata.__SEGGER_RTL_float64_ASinACos
-                0x0002b7c8       0x70 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_ASinACos.o)
-                0x0002b7c8                __SEGGER_RTL_float64_ASinACos
+                0x0002b7e0       0x70 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_ASinACos.o)
+                0x0002b7e0                __SEGGER_RTL_float64_ASinACos
 
 .text.Reset_Handler%90
-                0x0002b838       0x68
+                0x0002b850       0x68
  .text.Reset_Handler
-                0x0002b838       0x68 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x0002b838                Reset_Handler
+                0x0002b850       0x68 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x0002b850                Reset_Handler
 
 .text.__strchrnul%91
-                0x0002b8a0       0x60
+                0x0002b8b8       0x60
  .text.__strchrnul
-                0x0002b8a0       0x60 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchrnul.o)
-                0x0002b8a0                strchrnul
-                0x0002b8a0                __strchrnul
+                0x0002b8b8       0x60 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchrnul.o)
+                0x0002b8b8                strchrnul
+                0x0002b8b8                __strchrnul
 
 .text.vsnprintf%92
-                0x0002b900       0x60
+                0x0002b918       0x60
  .text.vsnprintf
-                0x0002b900       0x60 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vsnprintf.o)
-                0x0002b900                vsnprintf
+                0x0002b918       0x60 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vsnprintf.o)
+                0x0002b918                vsnprintf
 
 .rodata.__SEGGER_RTL_float64_ATan%93
-                0x0002b960       0x60
+                0x0002b978       0x60
  .rodata.__SEGGER_RTL_float64_ATan
-                0x0002b960       0x60 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_ATan.o)
-                0x0002b960                __SEGGER_RTL_float64_ATan
+                0x0002b978       0x60 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_ATan.o)
+                0x0002b978                __SEGGER_RTL_float64_ATan
 
 .text.__libc_start_init%94
-                0x0002b9c0       0x5c
+                0x0002b9d8       0x5c
  .text.__libc_start_init
-                0x0002b9c0       0x5c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
-                0x0002b9c0                __libc_init_array
+                0x0002b9d8       0x5c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
+                0x0002b9d8                __libc_init_array
 
 .text.__shgetc%95
-                0x0002ba1c       0x58
+                0x0002ba34       0x58
  .text.__shgetc
-                0x0002ba1c       0x58 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(shgetc.o)
-                0x0002ba1c                __shgetc
+                0x0002ba34       0x58 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(shgetc.o)
+                0x0002ba34                __shgetc
 
 .text.__fmt_s%96
-                0x0002ba74       0x58
- .text.__fmt_s  0x0002ba74       0x58 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_s.o)
-                0x0002ba74                __fmt_s
-                0x0002ba74                __fmt_0_needed
-                0x0002ba74                __fmt_s_needed
+                0x0002ba8c       0x58
+ .text.__fmt_s  0x0002ba8c       0x58 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_s.o)
+                0x0002ba8c                __fmt_s
+                0x0002ba8c                __fmt_0_needed
+                0x0002ba8c                __fmt_s_needed
 
 .text.__fmt_u%97
-                0x0002bacc       0x56
- .text.__fmt_u  0x0002bacc       0x56 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_u.o)
-                0x0002bacc                __fmt_u_needed
-                0x0002bacc                __fmt_u
+                0x0002bae4       0x56
+ .text.__fmt_u  0x0002bae4       0x56 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__fmt_u.o)
+                0x0002bae4                __fmt_u_needed
+                0x0002bae4                __fmt_u
 
-.text.ldexp%98  0x0002bb24       0x54
- .text.ldexp    0x0002bb24       0x54 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(ldexp.o)
-                0x0002bb24                ldexp
+.text.ldexp%98  0x0002bb3c       0x54
+ .text.ldexp    0x0002bb3c       0x54 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(ldexp.o)
+                0x0002bb3c                ldexp
 
 .text.strtox%99
-                0x0002bb78       0x52
- .text.strtox   0x0002bb78       0x52 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x0002bb90       0x52
+ .text.strtox   0x0002bb90       0x52 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
 
 .text.__aeabi_d2f%100
-                0x0002bbca       0x4c
+                0x0002bbe2       0x4c
  .text.__aeabi_d2f
-                0x0002bbca       0x4c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2f.o)
-                0x0002bbca                __aeabi_d2f
+                0x0002bbe2       0x4c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2f.o)
+                0x0002bbe2                __aeabi_d2f
 
 .text.__toread%101
-                0x0002bc16       0x4a
+                0x0002bc2e       0x4a
  .text.__toread
-                0x0002bc16       0x4a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__toread.o)
-                0x0002bc16                __toread
+                0x0002bc2e       0x4a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__toread.o)
+                0x0002bc2e                __toread
 
 .text.__aeabi_d2iz%102
-                0x0002bc60       0x4a
+                0x0002bc78       0x4a
  .text.__aeabi_d2iz
-                0x0002bc60       0x4a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2iz.o)
-                0x0002bc60                __aeabi_d2iz
+                0x0002bc78       0x4a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2iz.o)
+                0x0002bc78                __aeabi_d2iz
 
 .text.CMCC_Configure%103
-                0x0002bcac       0x48
+                0x0002bcc4       0x48
  .text.CMCC_Configure
-                0x0002bcac       0x48 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+                0x0002bcc4       0x48 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
 
-.text.atoi%104  0x0002bcf4       0x48
- .text.atoi     0x0002bcf4       0x48 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(atoi.o)
-                0x0002bcf4                atoi
+.text.atoi%104  0x0002bd0c       0x48
+ .text.atoi     0x0002bd0c       0x48 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(atoi.o)
+                0x0002bd0c                atoi
 
-.text%105       0x0002bd3c       0x40
- .text          0x0002bd3c       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+.text%105       0x0002bd54       0x40
+ .text          0x0002bd54       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
 
-.text%106       0x0002bd7c       0x40
- .text          0x0002bd7c       0x40 build/default/debug/LED.o
-                0x0002bd7c                all_LED_init
+.text%106       0x0002bd94       0x40
+ .text          0x0002bd94       0x40 build/default/debug/LED.o
+                0x0002bd94                all_LED_init
 
 .text.memmove%107
-                0x0002bdbc       0x40
- .text.memmove  0x0002bdbc       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memmove.o)
-                0x0002bdbc                memmove
+                0x0002bdd4       0x40
+ .text.memmove  0x0002bdd4       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memmove.o)
+                0x0002bdd4                memmove
 
 .rodata.__SEGGER_RTL_float64_SinCos%108
-                0x0002be00       0x40
+                0x0002be18       0x40
  .rodata.__SEGGER_RTL_float64_SinCos
-                0x0002be00       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_SinCos.o)
-                0x0002be00                __SEGGER_RTL_float64_SinCos
+                0x0002be18       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_SinCos.o)
+                0x0002be18                __SEGGER_RTL_float64_SinCos
 
 .text.__SEGGER_RTL_float32_PolyEvalP%109
-                0x0002be40       0x40
+                0x0002be58       0x40
  .text.__SEGGER_RTL_float32_PolyEvalP
-                0x0002be40       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float32_PolyEvalP.o)
-                0x0002be40                __SEGGER_RTL_float32_PolyEvalP
+                0x0002be58       0x40 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float32_PolyEvalP.o)
+                0x0002be58                __SEGGER_RTL_float32_PolyEvalP
 
 .text.__aeabi_dcmple%110
-                0x0002be80       0x3c
+                0x0002be98       0x3c
  .text.__aeabi_dcmple
-                0x0002be80       0x3c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmple.o)
-                0x0002be80                __aeabi_dcmple
+                0x0002be98       0x3c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmple.o)
+                0x0002be98                __aeabi_dcmple
 
 .text.__aeabi_dcmpge%111
-                0x0002bebc       0x3c
+                0x0002bed4       0x3c
  .text.__aeabi_dcmpge
-                0x0002bebc       0x3c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpge.o)
-                0x0002bebc                __aeabi_dcmpge
+                0x0002bed4       0x3c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpge.o)
+                0x0002bed4                __aeabi_dcmpge
 
 .text.ldexpf%112
-                0x0002bef8       0x3c
- .text.ldexpf   0x0002bef8       0x3c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(ldexpf.o)
-                0x0002bef8                ldexpf
+                0x0002bf10       0x3c
+ .text.ldexpf   0x0002bf10       0x3c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(ldexpf.o)
+                0x0002bf10                ldexpf
 
 .text.strstr%113
-                0x0002bf34       0x38
- .text.strstr   0x0002bf34       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strstr.o)
-                0x0002bf34                strstr
+                0x0002bf4c       0x38
+ .text.strstr   0x0002bf4c       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strstr.o)
+                0x0002bf4c                strstr
 
 .text.__fmt_state%114
-                0x0002bf6c       0x38
+                0x0002bf84       0x38
  .text.__fmt_state
-                0x0002bf6c       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
-                0x0002bf6c                __fmt_state
+                0x0002bf84       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002bf84                __fmt_state
 
 .rodata.__SEGGER_RTL_float64_Tan%115
-                0x0002bfa8       0x38
+                0x0002bfc0       0x38
  .rodata.__SEGGER_RTL_float64_Tan
-                0x0002bfa8       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_Tan.o)
-                0x0002bfa8                __SEGGER_RTL_float64_Tan
+                0x0002bfc0       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float64_Tan.o)
+                0x0002bfc0                __SEGGER_RTL_float64_Tan
 
 .text.__aeabi_dcmpgt%116
-                0x0002bfe0       0x38
+                0x0002bff8       0x38
  .text.__aeabi_dcmpgt
-                0x0002bfe0       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpgt.o)
-                0x0002bfe0                __aeabi_dcmpgt
+                0x0002bff8       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpgt.o)
+                0x0002bff8                __aeabi_dcmpgt
 
 .text.__aeabi_dcmplt%117
-                0x0002c018       0x38
+                0x0002c030       0x38
  .text.__aeabi_dcmplt
-                0x0002c018       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmplt.o)
-                0x0002c018                __aeabi_dcmplt
+                0x0002c030       0x38 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmplt.o)
+                0x0002c030                __aeabi_dcmplt
 
 .text.__pic32c_data_initialization%118
-                0x0002c050       0x34
+                0x0002c068       0x34
  .text.__pic32c_data_initialization
-                0x0002c050       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x0002c050                __pic32c_data_initialization
-                0x0002c050                __pic32_data_init
+                0x0002c068       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x0002c068                __pic32c_data_initialization
+                0x0002c068                __pic32_data_init
 
 .text.__stdio_exit%119
-                0x0002c084       0x34
+                0x0002c09c       0x34
  .text.__stdio_exit
-                0x0002c084       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
-                0x0002c084                __stdio_exit_needed
-                0x0002c084                __stdio_exit
+                0x0002c09c       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
+                0x0002c09c                __stdio_exit_needed
+                0x0002c09c                __stdio_exit
 
 .text.__aeabi_f2d%120
-                0x0002c0b8       0x34
+                0x0002c0d0       0x34
  .text.__aeabi_f2d
-                0x0002c0b8       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_f2d.o)
-                0x0002c0b8                __aeabi_f2d
+                0x0002c0d0       0x34 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_f2d.o)
+                0x0002c0d0                __aeabi_f2d
 
 .text.__aeabi_dcmpeq%121
-                0x0002c0ec       0x32
+                0x0002c104       0x32
  .text.__aeabi_dcmpeq
-                0x0002c0ec       0x32 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpeq.o)
-                0x0002c0ec                __aeabi_dcmpeq
+                0x0002c104       0x32 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dcmpeq.o)
+                0x0002c104                __aeabi_dcmpeq
 
-.text%122       0x0002c120       0x30
- .text          0x0002c120       0x30 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
-                0x0002c120                __aeabi_uldivmod
+.text%122       0x0002c138       0x30
+ .text          0x0002c138       0x30 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_aeabi_uldivmod.o)
+                0x0002c138                __aeabi_uldivmod
 
 .text.__pop_float%123
-                0x0002c150       0x2a
+                0x0002c168       0x2a
  .text.__pop_float
-                0x0002c150       0x2a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_float.o)
-                0x0002c150                __pop_float_needed
-                0x0002c150                __pop_float
+                0x0002c168       0x2a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__pop_float.o)
+                0x0002c168                __pop_float_needed
+                0x0002c168                __pop_float
 
 .text.FPU_Configure%124
-                0x0002c17a       0x28
+                0x0002c192       0x28
  .text.FPU_Configure
-                0x0002c17a       0x28 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+                0x0002c192       0x28 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
 
 .text.__uflow%125
-                0x0002c1a2       0x28
- .text.__uflow  0x0002c1a2       0x28 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__uflow.o)
-                0x0002c1a2                __uflow
+                0x0002c1ba       0x28
+ .text.__uflow  0x0002c1ba       0x28 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__uflow.o)
+                0x0002c1ba                __uflow
 
 .text.__string_out%126
-                0x0002c1ca       0x28
+                0x0002c1e2       0x28
  .text.__string_out
-                0x0002c1ca       0x28 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
-                0x0002c1ca                __out
+                0x0002c1e2       0x28 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002c1e2                __out
 
-.rodata%127     0x0002c1f2       0x24
- .rodata        0x0002c1f2       0x24 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
+.rodata%127     0x0002c20a       0x24
+ .rodata        0x0002c20a       0x24 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtbegin.o
 
 .text.__aeabi_d2uiz%128
-                0x0002c216       0x24
+                0x0002c22e       0x24
  .text.__aeabi_d2uiz
-                0x0002c216       0x24 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2uiz.o)
-                0x0002c216                __aeabi_d2uiz
+                0x0002c22e       0x24 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_d2uiz.o)
+                0x0002c22e                __aeabi_d2uiz
 
-.rodata%129     0x0002c23a       0x24
- .rodata        0x0002c23a       0x24 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtend.o
+.rodata%129     0x0002c252       0x24
+ .rodata        0x0002c252       0x24 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crtend.o
 
 .text.memcmp%130
-                0x0002c25e       0x22
- .text.memcmp   0x0002c25e       0x22 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
-                0x0002c25e                memcmp
+                0x0002c276       0x22
+ .text.memcmp   0x0002c276       0x22 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcmp.o)
+                0x0002c276                memcmp
 
 .text.__aeabi_i2d%131
-                0x0002c280       0x22
+                0x0002c298       0x22
  .text.__aeabi_i2d
-                0x0002c280       0x22 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_i2d.o)
-                0x0002c280                __aeabi_i2d
+                0x0002c298       0x22 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_i2d.o)
+                0x0002c298                __aeabi_i2d
 
-.text.fma%132   0x0002c2a4       0x20
- .text.fma      0x0002c2a4       0x20 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(fma.o)
-                0x0002c2a4                fma
+.text.fma%132   0x0002c2bc       0x20
+ .text.fma      0x0002c2bc       0x20 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(fma.o)
+                0x0002c2bc                fma
 
-.rodata%133     0x0002c2c4       0x1f
- .rodata        0x0002c2c4       0x1f build/default/debug/Towers.o
+.rodata%133     0x0002c2dc       0x1f
+ .rodata        0x0002c2dc       0x1f build/default/debug/Towers.o
 
-.rodata%134     0x0002c2e4       0x1f
- .rodata        0x0002c2e4       0x1f build/default/debug/Sensors.o
+.rodata%134     0x0002c2fc       0x1f
+ .rodata        0x0002c2fc       0x1f build/default/debug/Sensors.o
 
 .rodata.str1.1%135
-                0x0002c303       0x1f
+                0x0002c31b       0x1f
  .rodata.str1.1
-                0x0002c303       0x1f C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002c31b       0x1f C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
                                   0x8 (size before relaxing)
 
 .text.__dinit_copy%136
-                0x0002c322       0x1e
+                0x0002c33a       0x1e
  .text.__dinit_copy
-                0x0002c322       0x1e C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
-                0x0002c322                __dinit_copy_needed
-                0x0002c322                __dinit_copy
+                0x0002c33a       0x1e C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
+                0x0002c33a                __dinit_copy_needed
+                0x0002c33a                __dinit_copy
 
 .text.vfprintf%137
-                0x0002c340       0x1c
+                0x0002c358       0x1c
  .text.vfprintf
-                0x0002c340       0x1c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vfprintf.o)
-                0x0002c340                vfprintf
+                0x0002c358       0x1c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(vfprintf.o)
+                0x0002c358                vfprintf
 
 .rodata.__SEGGER_RTL_float32_Tan%138
-                0x0002c35c       0x1c
+                0x0002c374       0x1c
  .rodata.__SEGGER_RTL_float32_Tan
-                0x0002c35c       0x1c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float32_Tan.o)
-                0x0002c35c                __SEGGER_RTL_float32_Tan
+                0x0002c374       0x1c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__SEGGER_RTL_float32_Tan.o)
+                0x0002c374                __SEGGER_RTL_float32_Tan
 
 .text.__aeabi_ui2d%139
-                0x0002c378       0x1c
+                0x0002c390       0x1c
  .text.__aeabi_ui2d
-                0x0002c378       0x1c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_ui2d.o)
-                0x0002c378                __aeabi_ui2d
+                0x0002c390       0x1c C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_ui2d.o)
+                0x0002c390                __aeabi_ui2d
 
 .text.snprintf%140
-                0x0002c394       0x1a
+                0x0002c3ac       0x1a
  .text.snprintf
-                0x0002c394       0x1a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(snprintf.o)
-                0x0002c394                snprintf
+                0x0002c3ac       0x1a C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(snprintf.o)
+                0x0002c3ac                snprintf
 
 .text.memcpy%141
-                0x0002c3b0       0x18
- .text.memcpy   0x0002c3b0       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
-                0x0002c3b0                memcpy
+                0x0002c3c8       0x18
+ .text.memcpy   0x0002c3c8       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memcpy.o)
+                0x0002c3c8                memcpy
 
 .text.strlen%142
-                0x0002c3c8       0x18
- .text.strlen   0x0002c3c8       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strlen.o)
-                0x0002c3c8                strlen
+                0x0002c3e0       0x18
+ .text.strlen   0x0002c3e0       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strlen.o)
+                0x0002c3e0                strlen
 
 .text.__shlim%143
-                0x0002c3e0       0x18
- .text.__shlim  0x0002c3e0       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(shgetc.o)
-                0x0002c3e0                __shlim
+                0x0002c3f8       0x18
+ .text.__shlim  0x0002c3f8       0x18 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(shgetc.o)
+                0x0002c3f8                __shlim
 
 .text.strtoull%144
-                0x0002c3f8       0x16
+                0x0002c410       0x16
  .text.strtoull
-                0x0002c3f8       0x16 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
-                0x0002c3f8                strtoull
-                0x0002c3f8                __strtoull_internal
+                0x0002c410       0x16 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x0002c410                strtoull
+                0x0002c410                __strtoull_internal
 
-.rodata%145     0x0002c40e       0x16
- .rodata        0x0002c40e       0x16 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+.rodata%145     0x0002c426       0x16
+ .rodata        0x0002c426       0x16 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
 
-.rodata%146     0x0002c424       0x14
- .rodata        0x0002c424       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+.rodata%146     0x0002c43c       0x14
+ .rodata        0x0002c43c       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
 
 .text.memset%147
-                0x0002c438       0x14
- .text.memset   0x0002c438       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
-                0x0002c438                memset
+                0x0002c450       0x14
+ .text.memset   0x0002c450       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(memset.o)
+                0x0002c450                memset
 
 .text.strchr%148
-                0x0002c44c       0x14
- .text.strchr   0x0002c44c       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchr.o)
-                0x0002c44c                strchr
+                0x0002c464       0x14
+ .text.strchr   0x0002c464       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strchr.o)
+                0x0002c464                strchr
 
 .text.strtoll%149
-                0x0002c460       0x14
- .text.strtoll  0x0002c460       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
-                0x0002c460                strtoll
-                0x0002c460                __strtoll_internal
+                0x0002c478       0x14
+ .text.strtoll  0x0002c478       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x0002c478                strtoll
+                0x0002c478                __strtoll_internal
 
 .text.strtoul%150
-                0x0002c474       0x14
- .text.strtoul  0x0002c474       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
-                0x0002c474                __strtoul_internal
-                0x0002c474                strtoul
+                0x0002c48c       0x14
+ .text.strtoul  0x0002c48c       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x0002c48c                __strtoul_internal
+                0x0002c48c                strtoul
 
 .text.strtol%151
-                0x0002c488       0x14
- .text.strtol   0x0002c488       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
-                0x0002c488                strtol
-                0x0002c488                __strtol_internal
+                0x0002c4a0       0x14
+ .text.strtol   0x0002c4a0       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x0002c4a0                strtol
+                0x0002c4a0                __strtol_internal
 
 .text.stpcpy%152
-                0x0002c49c       0x14
- .text.stpcpy   0x0002c49c       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(stpcpy.o)
-                0x0002c49c                __stpcpy
-                0x0002c49c                stpcpy
+                0x0002c4b4       0x14
+ .text.stpcpy   0x0002c4b4       0x14 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(stpcpy.o)
+                0x0002c4b4                __stpcpy
+                0x0002c4b4                stpcpy
 
 .text.__dinit_clear%153
-                0x0002c4b0       0x12
+                0x0002c4c8       0x12
  .text.__dinit_clear
-                0x0002c4b0       0x12 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
-                0x0002c4b0                __dinit_clear
-                0x0002c4b0                __dinit_clear_needed
+                0x0002c4c8       0x12 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_clear.o)
+                0x0002c4c8                __dinit_clear
+                0x0002c4c8                __dinit_clear_needed
 
 .text.tolower%154
-                0x0002c4c2        0xe
- .text.tolower  0x0002c4c2        0xe C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(tolower.o)
-                0x0002c4c2                tolower
+                0x0002c4da        0xe
+ .text.tolower  0x0002c4da        0xe C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(tolower.o)
+                0x0002c4da                tolower
 
 .text.toupper%155
-                0x0002c4d0        0xe
- .text.toupper  0x0002c4d0        0xe C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(toupper.o)
-                0x0002c4d0                toupper
+                0x0002c4e8        0xe
+ .text.toupper  0x0002c4e8        0xe C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(toupper.o)
+                0x0002c4e8                toupper
 
 .text.strcpy%156
-                0x0002c4de        0xc
- .text.strcpy   0x0002c4de        0xc C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strcpy.o)
-                0x0002c4de                strcpy
+                0x0002c4f6        0xc
+ .text.strcpy   0x0002c4f6        0xc C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libc-size-musl.a(strcpy.o)
+                0x0002c4f6                strcpy
 
 .text.Startup_XC_Hooks%157
-                0x0002c4ea        0xa
+                0x0002c502        0xa
  .text.Startup_XC_Hooks
-                0x0002c4ea        0xa C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x0002c4ea                _on_reset
-                0x0002c4ec                _on_bootstrap
-                0x0002c4ee                _on_exit
-                0x0002c4f0                __xc32_on_reset
-                0x0002c4f2                __xc32_on_bootstrap
+                0x0002c502        0xa C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x0002c502                _on_reset
+                0x0002c504                _on_bootstrap
+                0x0002c506                _on_exit
+                0x0002c508                __xc32_on_reset
+                0x0002c50a                __xc32_on_bootstrap
 
 .text.NMI_Handler%158
-                0x0002c4f4        0x8
+                0x0002c50c        0x8
  .text.NMI_Handler
-                0x0002c4f4        0x8 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x0002c4f4                NMI_Handler
+                0x0002c50c        0x8 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x0002c50c                NMI_Handler
 
 .text.MemManage_Handler%159
-                0x0002c4fc        0x8
+                0x0002c514        0x8
  .text.MemManage_Handler
-                0x0002c4fc        0x8 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x0002c4fc                MemManage_Handler
+                0x0002c514        0x8 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x0002c514                MemManage_Handler
 
 .text.SVC_Handler%160
-                0x0002c504        0x8
+                0x0002c51c        0x8
  .text.SVC_Handler
-                0x0002c504        0x8 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x0002c504                SVC_Handler
+                0x0002c51c        0x8 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x0002c51c                SVC_Handler
 
 .text.DebugMon_Handler%161
-                0x0002c50c        0x8
+                0x0002c524        0x8
  .text.DebugMon_Handler
-                0x0002c50c        0x8 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x0002c50c                DebugMon_Handler
+                0x0002c524        0x8 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x0002c524                DebugMon_Handler
 
 .text.__aeabi_dsub%162
-                0x0002c514        0x8
+                0x0002c52c        0x8
  .text.__aeabi_dsub
-                0x0002c514        0x8 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dsub.o)
-                0x0002c514                __aeabi_dsub
+                0x0002c52c        0x8 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libm-fast-emfloat.a(__aeabi_dsub.o)
+                0x0002c52c                __aeabi_dsub
 
 .text.__dummy_decompress%163
-                0x0002639c        0x4
+                0x000235ec        0x4
  .text.__dummy_decompress
-                0x0002639c        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x0002639c                __dinit_decompress
-                0x0002639c                __dinit_copy_val_data
-                0x0002639c                __dinit_copy_emb
+                0x000235ec        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x000235ec                __dinit_decompress
+                0x000235ec                __dinit_copy_val_data
+                0x000235ec                __dinit_copy_emb
 
 .text.strtoimax%164
-                0x0002686c        0x4
+                0x000263b4        0x4
  .text.strtoimax
-                0x0002686c        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
-                0x0002686c                __strtoimax_internal
-                0x0002686c                strtoimax
+                0x000263b4        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x000263b4                __strtoimax_internal
+                0x000263b4                strtoimax
 
 .text.strtoumax%165
-                0x00029d14        0x4
+                0x00026884        0x4
  .text.strtoumax
-                0x00029d14        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
-                0x00029d14                __strtoumax_internal
-                0x00029d14                strtoumax
+                0x00026884        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(strtol.o)
+                0x00026884                __strtoumax_internal
+                0x00026884                strtoumax
 
 .text.__toread_needs_stdio_exit%166
-                0x00029ffc        0x4
+                0x00029d2c        0x4
  .text.__toread_needs_stdio_exit
-                0x00029ffc        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__toread.o)
-                0x00029ffc                __toread_needs_stdio_exit
+                0x00029d2c        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__toread.o)
+                0x00029d2c                __toread_needs_stdio_exit
 
 .text.__dummy_fmt3%167
-                0x0002a2ac        0x4
+                0x0002a014        0x4
  .text.__dummy_fmt3
-                0x0002a2ac        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002a014        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
 
 .text.__dummy_fmt4%168
-                0x0002bdfc        0x4
+                0x0002a2c4        0x4
  .text.__dummy_fmt4
-                0x0002bdfc        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002a2c4        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
 
 .text.__dummy_fmts%169
-                0x0002bfa4        0x4
+                0x0002be14        0x4
  .text.__dummy_fmts
-                0x0002bfa4        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
+                0x0002be14        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__printf_core.o)
 
 .text.__dummy1%170
-                0x0002b7c2        0x4
+                0x0002bfbc        0x4
  .text.__dummy1
-                0x0002b7c2        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
-                0x0002b7c2                __fclose
+                0x0002bfbc        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
+                0x0002bfbc                __fclose
 
 .text.__tolower_l%171
-                0x0002c51c        0x4
+                0x0002b7da        0x4
  .text.__tolower_l
-                0x0002c51c        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(tolower.o)
-                0x0002c51c                tolower_l
-                0x0002c51c                __tolower_l
+                0x0002b7da        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(tolower.o)
+                0x0002b7da                tolower_l
+                0x0002b7da                __tolower_l
 
 .text.__toupper_l%172
-                0x0002c520        0x4
+                0x0002c534        0x4
  .text.__toupper_l
-                0x0002c520        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(toupper.o)
-                0x0002c520                __toupper_l
-                0x0002c520                toupper_l
+                0x0002c534        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(toupper.o)
+                0x0002c534                __toupper_l
+                0x0002c534                toupper_l
 
-.text%173       0x0002c524        0x4
- .text          0x0002c524        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
-                0x0002c524                __aeabi_idiv0
-                0x0002c524                __aeabi_ldiv0
+.text%173       0x0002c538        0x4
+ .text          0x0002c538        0x4 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard\libgcc.a(_dvmd_tls.o)
+                0x0002c538                __aeabi_idiv0
+                0x0002c538                __aeabi_ldiv0
 
 .text.Default_Handler%174
-                0x000291ca        0x2
+                0x000291e2        0x2
  .text.Default_Handler
-                0x000291ca        0x2 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
-                0x000291ca                EIC_EXTINT_9_Handler
-                0x000291ca                TCC0_MC5_Handler
-                0x000291ca                SVCall_Handler
-                0x000291ca                SERCOM0_2_Handler
-                0x000291ca                USB_SOF_HSOF_Handler
-                0x000291ca                Reserved106
-                0x000291ca                TCC2_MC2_Handler
-                0x000291ca                EVSYS_0_Handler
-                0x000291ca                TRNG_Handler
-                0x000291ca                HardFault_Handler
-                0x000291ca                TC2_Handler
-                0x000291ca                USB_TRCPT0_Handler
-                0x000291ca                DAC_OTHER_Handler
-                0x000291ca                AC_Handler
-                0x000291ca                DAC_EMPTY_0_Handler
-                0x000291ca                DMAC_OTHER_Handler
-                0x000291ca                EIC_EXTINT_5_Handler
-                0x000291ca                SERCOM3_1_Handler
-                0x000291ca                SysTick_Handler
-                0x000291ca                SERCOM4_OTHER_Handler
-                0x000291ca                SERCOM3_2_Handler
-                0x000291ca                Reserved72
-                0x000291ca                EIC_EXTINT_6_Handler
-                0x000291ca                PendSV_Handler
-                0x000291ca                Reserved84
-                0x000291ca                EVSYS_3_Handler
-                0x000291ca                Reserved43
-                0x000291ca                QSPI_Handler
-                0x000291ca                NonMaskableInt_Handler
-                0x000291ca                TCC2_MC0_Handler
-                0x000291ca                PDEC_OTHER_Handler
-                0x000291ca                PDEC_MC1_Handler
-                0x000291ca                TCC2_MC1_Handler
-                0x000291ca                OSCCTRL_XOSC1_Handler
-                0x000291ca                PDEC_MC0_Handler
-                0x000291ca                EIC_EXTINT_4_Handler
-                0x000291ca                Reserved103
-                0x000291ca                EIC_EXTINT_7_Handler
-                0x000291ca                SERCOM0_OTHER_Handler
-                0x000291ca                EVSYS_OTHER_Handler
-                0x000291ca                Reserved128
-                0x000291ca                SERCOM0_0_Handler
-                0x000291ca                RTC_Handler
-                0x000291ca                UsageFault_Handler
-                0x000291ca                SERCOM4_0_Handler
-                0x000291ca                Reserved101
-                0x000291ca                TCC1_MC0_Handler
-                0x000291ca                SERCOM1_OTHER_Handler
-                0x000291ca                TCC2_OTHER_Handler
-                0x000291ca                EIC_EXTINT_11_Handler
-                0x000291ca                SUPC_BODDET_Handler
-                0x000291ca                Reserved79
-                0x000291ca                EIC_EXTINT_14_Handler
-                0x000291ca                OSC32KCTRL_Handler
-                0x000291ca                EVSYS_1_Handler
-                0x000291ca                DMAC_0_Handler
-                0x000291ca                SUPC_OTHER_Handler
-                0x000291ca                Reserved74
-                0x000291ca                WDT_Handler
-                0x000291ca                EIC_EXTINT_15_Handler
-                0x000291ca                Reserved111
-                0x000291ca                EIC_EXTINT_1_Handler
-                0x000291ca                SERCOM5_0_Handler
-                0x000291ca                TC1_Handler
-                0x000291ca                TCC1_MC1_Handler
-                0x000291ca                EIC_EXTINT_0_Handler
-                0x000291ca                TCC1_OTHER_Handler
-                0x000291ca                PAC_Handler
-                0x000291ca                SERCOM4_1_Handler
-                0x000291ca                TC3_Handler
-                0x000291ca                Reserved71
-                0x000291ca                DAC_RESRDY_0_Handler
-                0x000291ca                SERCOM5_1_Handler
-                0x000291ca                Reserved113
-                0x000291ca                DMAC_2_Handler
-                0x000291ca                TCC0_MC4_Handler
-                0x000291ca                USB_TRCPT1_Handler
-                0x000291ca                SERCOM0_1_Handler
-                0x000291ca                Reserved73
-                0x000291ca                Reserved42
-                0x000291ca                TCC0_MC3_Handler
-                0x000291ca                EIC_EXTINT_12_Handler
-                0x000291ca                OSCCTRL_DPLL0_Handler
-                0x000291ca                Reserved76
-                0x000291ca                Default_Handler
-                0x000291ca                SERCOM5_OTHER_Handler
-                0x000291ca                PM_Handler
-                0x000291ca                OSCCTRL_DFLL_Handler
-                0x000291ca                Reserved114
-                0x000291ca                DAC_RESRDY_1_Handler
-                0x000291ca                DMAC_1_Handler
-                0x000291ca                USB_OTHER_Handler
-                0x000291ca                TCC0_OTHER_Handler
-                0x000291ca                Reserved78
-                0x000291ca                EIC_EXTINT_10_Handler
-                0x000291ca                TCC1_MC3_Handler
-                0x000291ca                OSCCTRL_XOSC0_Handler
-                0x000291ca                TCC0_MC0_Handler
-                0x000291ca                EIC_EXTINT_2_Handler
-                0x000291ca                SDHC0_Handler
-                0x000291ca                SERCOM1_1_Handler
-                0x000291ca                PCC_Handler
-                0x000291ca                EIC_EXTINT_13_Handler
-                0x000291ca                SERCOM1_0_Handler
-                0x000291ca                Reserved102
-                0x000291ca                Reserved70
-                0x000291ca                PUKCC_Handler
-                0x000291ca                SERCOM2_1_Handler
-                0x000291ca                SERCOM1_2_Handler
-                0x000291ca                SERCOM3_0_Handler
-                0x000291ca                SERCOM4_2_Handler
-                0x000291ca                Reserved112
-                0x000291ca                TCC1_MC2_Handler
-                0x000291ca                ADC1_RESRDY_Handler
-                0x000291ca                NVMCTRL_1_Handler
-                0x000291ca                SERCOM5_2_Handler
-                0x000291ca                SERCOM2_2_Handler
-                0x000291ca                DAC_EMPTY_1_Handler
-                0x000291ca                ADC1_OTHER_Handler
-                0x000291ca                Reserved44
-                0x000291ca                OSCCTRL_DPLL1_Handler
-                0x000291ca                EIC_EXTINT_3_Handler
-                0x000291ca                SERCOM3_OTHER_Handler
-                0x000291ca                Reserved77
-                0x000291ca                Reserved104
-                0x000291ca                EIC_EXTINT_8_Handler
-                0x000291ca                NVMCTRL_0_Handler
-                0x000291ca                ADC0_RESRDY_Handler
-                0x000291ca                ADC0_OTHER_Handler
-                0x000291ca                MCLK_Handler
-                0x000291ca                EVSYS_2_Handler
-                0x000291ca                SERCOM2_OTHER_Handler
-                0x000291ca                BusFault_Handler
-                0x000291ca                FREQM_Handler
-                0x000291ca                TC0_Handler
-                0x000291ca                MemoryManagement_Handler
-                0x000291ca                Reserved105
-                0x000291ca                TCC0_MC1_Handler
-                0x000291ca                DMAC_3_Handler
-                0x000291ca                DebugMonitor_Handler
-                0x000291ca                RAMECC_Handler
-                0x000291ca                SERCOM2_0_Handler
-                0x000291ca                AES_Handler
-                0x000291ca                ICM_Handler
-                0x000291ca                TCC0_MC2_Handler
-                0x000291ca                Reserved75
+                0x000291e2        0x2 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
+                0x000291e2                EIC_EXTINT_9_Handler
+                0x000291e2                TCC0_MC5_Handler
+                0x000291e2                SVCall_Handler
+                0x000291e2                SERCOM0_2_Handler
+                0x000291e2                USB_SOF_HSOF_Handler
+                0x000291e2                Reserved106
+                0x000291e2                TCC2_MC2_Handler
+                0x000291e2                EVSYS_0_Handler
+                0x000291e2                TRNG_Handler
+                0x000291e2                HardFault_Handler
+                0x000291e2                TC2_Handler
+                0x000291e2                USB_TRCPT0_Handler
+                0x000291e2                DAC_OTHER_Handler
+                0x000291e2                AC_Handler
+                0x000291e2                DAC_EMPTY_0_Handler
+                0x000291e2                DMAC_OTHER_Handler
+                0x000291e2                EIC_EXTINT_5_Handler
+                0x000291e2                SERCOM3_1_Handler
+                0x000291e2                SysTick_Handler
+                0x000291e2                SERCOM4_OTHER_Handler
+                0x000291e2                SERCOM3_2_Handler
+                0x000291e2                Reserved72
+                0x000291e2                EIC_EXTINT_6_Handler
+                0x000291e2                PendSV_Handler
+                0x000291e2                Reserved84
+                0x000291e2                EVSYS_3_Handler
+                0x000291e2                Reserved43
+                0x000291e2                QSPI_Handler
+                0x000291e2                NonMaskableInt_Handler
+                0x000291e2                TCC2_MC0_Handler
+                0x000291e2                PDEC_OTHER_Handler
+                0x000291e2                PDEC_MC1_Handler
+                0x000291e2                TCC2_MC1_Handler
+                0x000291e2                OSCCTRL_XOSC1_Handler
+                0x000291e2                PDEC_MC0_Handler
+                0x000291e2                EIC_EXTINT_4_Handler
+                0x000291e2                Reserved103
+                0x000291e2                EIC_EXTINT_7_Handler
+                0x000291e2                SERCOM0_OTHER_Handler
+                0x000291e2                EVSYS_OTHER_Handler
+                0x000291e2                Reserved128
+                0x000291e2                SERCOM0_0_Handler
+                0x000291e2                RTC_Handler
+                0x000291e2                UsageFault_Handler
+                0x000291e2                SERCOM4_0_Handler
+                0x000291e2                Reserved101
+                0x000291e2                TCC1_MC0_Handler
+                0x000291e2                SERCOM1_OTHER_Handler
+                0x000291e2                TCC2_OTHER_Handler
+                0x000291e2                EIC_EXTINT_11_Handler
+                0x000291e2                SUPC_BODDET_Handler
+                0x000291e2                Reserved79
+                0x000291e2                EIC_EXTINT_14_Handler
+                0x000291e2                OSC32KCTRL_Handler
+                0x000291e2                EVSYS_1_Handler
+                0x000291e2                DMAC_0_Handler
+                0x000291e2                SUPC_OTHER_Handler
+                0x000291e2                Reserved74
+                0x000291e2                WDT_Handler
+                0x000291e2                EIC_EXTINT_15_Handler
+                0x000291e2                Reserved111
+                0x000291e2                EIC_EXTINT_1_Handler
+                0x000291e2                SERCOM5_0_Handler
+                0x000291e2                TC1_Handler
+                0x000291e2                TCC1_MC1_Handler
+                0x000291e2                EIC_EXTINT_0_Handler
+                0x000291e2                TCC1_OTHER_Handler
+                0x000291e2                PAC_Handler
+                0x000291e2                SERCOM4_1_Handler
+                0x000291e2                TC3_Handler
+                0x000291e2                Reserved71
+                0x000291e2                DAC_RESRDY_0_Handler
+                0x000291e2                SERCOM5_1_Handler
+                0x000291e2                Reserved113
+                0x000291e2                DMAC_2_Handler
+                0x000291e2                TCC0_MC4_Handler
+                0x000291e2                USB_TRCPT1_Handler
+                0x000291e2                SERCOM0_1_Handler
+                0x000291e2                Reserved73
+                0x000291e2                Reserved42
+                0x000291e2                TCC0_MC3_Handler
+                0x000291e2                EIC_EXTINT_12_Handler
+                0x000291e2                OSCCTRL_DPLL0_Handler
+                0x000291e2                Reserved76
+                0x000291e2                Default_Handler
+                0x000291e2                SERCOM5_OTHER_Handler
+                0x000291e2                PM_Handler
+                0x000291e2                OSCCTRL_DFLL_Handler
+                0x000291e2                Reserved114
+                0x000291e2                DAC_RESRDY_1_Handler
+                0x000291e2                DMAC_1_Handler
+                0x000291e2                USB_OTHER_Handler
+                0x000291e2                TCC0_OTHER_Handler
+                0x000291e2                Reserved78
+                0x000291e2                EIC_EXTINT_10_Handler
+                0x000291e2                TCC1_MC3_Handler
+                0x000291e2                OSCCTRL_XOSC0_Handler
+                0x000291e2                TCC0_MC0_Handler
+                0x000291e2                EIC_EXTINT_2_Handler
+                0x000291e2                SDHC0_Handler
+                0x000291e2                SERCOM1_1_Handler
+                0x000291e2                PCC_Handler
+                0x000291e2                EIC_EXTINT_13_Handler
+                0x000291e2                SERCOM1_0_Handler
+                0x000291e2                Reserved102
+                0x000291e2                Reserved70
+                0x000291e2                PUKCC_Handler
+                0x000291e2                SERCOM2_1_Handler
+                0x000291e2                SERCOM1_2_Handler
+                0x000291e2                SERCOM3_0_Handler
+                0x000291e2                SERCOM4_2_Handler
+                0x000291e2                Reserved112
+                0x000291e2                TCC1_MC2_Handler
+                0x000291e2                ADC1_RESRDY_Handler
+                0x000291e2                NVMCTRL_1_Handler
+                0x000291e2                SERCOM5_2_Handler
+                0x000291e2                SERCOM2_2_Handler
+                0x000291e2                DAC_EMPTY_1_Handler
+                0x000291e2                ADC1_OTHER_Handler
+                0x000291e2                Reserved44
+                0x000291e2                OSCCTRL_DPLL1_Handler
+                0x000291e2                EIC_EXTINT_3_Handler
+                0x000291e2                SERCOM3_OTHER_Handler
+                0x000291e2                Reserved77
+                0x000291e2                Reserved104
+                0x000291e2                EIC_EXTINT_8_Handler
+                0x000291e2                NVMCTRL_0_Handler
+                0x000291e2                ADC0_RESRDY_Handler
+                0x000291e2                ADC0_OTHER_Handler
+                0x000291e2                MCLK_Handler
+                0x000291e2                EVSYS_2_Handler
+                0x000291e2                SERCOM2_OTHER_Handler
+                0x000291e2                BusFault_Handler
+                0x000291e2                FREQM_Handler
+                0x000291e2                TC0_Handler
+                0x000291e2                MemoryManagement_Handler
+                0x000291e2                Reserved105
+                0x000291e2                TCC0_MC1_Handler
+                0x000291e2                DMAC_3_Handler
+                0x000291e2                DebugMonitor_Handler
+                0x000291e2                RAMECC_Handler
+                0x000291e2                SERCOM2_0_Handler
+                0x000291e2                AES_Handler
+                0x000291e2                ICM_Handler
+                0x000291e2                TCC0_MC2_Handler
+                0x000291e2                Reserved75
 
 .text.__dummy_init_tls%175
-                0x0002961e        0x2
+                0x00029636        0x2
  .text.__dummy_init_tls
-                0x0002961e        0x2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
-                0x0002961e                xc32_init_tls
+                0x00029636        0x2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
+                0x00029636                xc32_init_tls
 
 .text.__dummy%176
-                0x0002a76e        0x2
- .text.__dummy  0x0002a76e        0x2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
-                0x0002a76e                __init_stdio
-                0x0002a76e                __init_host
+                0x0002a786        0x2
+ .text.__dummy  0x0002a786        0x2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__libc_start_main.o)
+                0x0002a786                __init_stdio
+                0x0002a786                __init_host
 
 .text.__dummy%177
-                0x0002abc2        0x2
- .text.__dummy  0x0002abc2        0x2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
-                0x0002abc2                __stdio_exit_ofl
+                0x0002abda        0x2
+ .text.__dummy  0x0002abda        0x2 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libg-musl.a(__stdio_exit.o)
+                0x0002abda                __stdio_exit_ofl
 
 .text%z122      0x00000000        0x0
  .text          0x00000000        0x0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(pic32_data_init_copy.o)
@@ -3691,7 +3691,7 @@ LOAD data_init
  .text          0x00000000        0x0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard\libpic32c.a(data_init.o)
 
 .text%z166      0x00000000        0x0
- .text          0x00000000        0x0 C:\Users\Saulius\AppData\Local\Temp\ccOZuSXX.o
+ .text          0x00000000        0x0 C:\Users\Saulius\AppData\Local\Temp\cc5Megfx.o
 
 .text%z167      0x00000000        0x0
  .text          0x00000000        0x0 C:/Program Files/Microchip/xc32/v5.10/bin/bin/../../lib/gcc/pic32c/13.2.1/thumb/v7e-m+fp/hard/crti.o
